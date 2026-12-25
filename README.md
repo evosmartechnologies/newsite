@@ -11,7 +11,7 @@ pnpm dev
 
 ## Deploy on Vercel
 
-- Import this repository with the project root as the Root Directory.
+- Set Vercel's Root Directory to the folder containing `package.json`, `next.config.ts`, and `src/app` (`.` if those files are at the repository root).
 - Select Next.js, or let Vercel detect it automatically.
 - Keep the default build and output settings.
 - No Environment Variables are currently required.
