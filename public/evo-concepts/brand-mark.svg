@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500" viewBox="0 0 500 500">
+  <rect width="500" height="500" rx="250" fill="#17102d"/>
+  <circle cx="250" cy="250" r="225" fill="none" stroke="#875cff" stroke-width="2"/>
+  <text x="250" y="282" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="120" font-weight="700" letter-spacing="-8">evo</text>
+  <text x="250" y="330" text-anchor="middle" fill="#d5c5ff" font-family="Arial, sans-serif" font-size="19" letter-spacing="2">SMART TECHNOLOGIES</text>
+</svg>

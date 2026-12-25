@@ -1,0 +1,9 @@
+/tek-assets/blogs/wp-content/themes/tekrevol/css/bootstrap-5.min.css
+/tek-assets/new-assets/css/style-updated.css
+/tek-assets/new-assets/css/custom-updated.css
+/tek-assets/new-assets/css/header-footer.css
+/tek-assets/new-assets/css/responsive.css
+/tek-assets/new-assets/css/main-style.css
+/tek-assets/new-assets/css/custom.css
+/tek-assets/new-assets/css/ai-development-company/ai-services.css
+/tek-assets/new-assets/css/discovery.css

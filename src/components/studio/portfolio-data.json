@@ -1,0 +1,534 @@
+[
+  {
+    "title": "Rise Up King",
+    "description": "Rise Up Kings brings goal-setting and gamified growth into one place. Entrepreneurs can track progress across faith, fitness and finances, and find encouragement in a community moving toward the same goals.",
+    "front": "/tek-assets/static/rise-up-portfolio-a8811f563f6116e403ce421d654fdb6b.webp",
+    "back": "/tek-assets/static/riseup-back-448efda02cecb4c2efd9da11068b6979.webp",
+    "href": "case-studies/rise-up-kings.html"
+  },
+  {
+    "title": "Tamreeni",
+    "description": "Tamreeni brings personalized fitness plans into a simple app experience. Since launch, it has passed 3 million downloads, with reported increases of 40% in engagement and 60% in retention.",
+    "front": "/tek-assets/static/tamreeni-case-back-4698615fc086e662f90a0e2ebfe5a04f.webp",
+    "back": "/tek-assets/static/tamreeni-back-777773c4856780385b820327bb8900a2.webp",
+    "href": "case-studies/tamreeni.html"
+  },
+  {
+    "title": "Animal Debt Disaster",
+    "description": "This physics-based puzzle game lets players use offbeat tools to work through challenges inside cartoon animals. It is deliberately silly, a little surprising and still challenging enough to keep you playing.",
+    "front": "/tek-assets/static/animal-debt-feature-037d0813a3321403be718f0e1dc8218b.webp",
+    "back": "/tek-assets/static/animadebt-back-428881e58d42ca8cf205f9646996191f.webp",
+    "href": "case-studies/animal-debt-disaster.html"
+  },
+  {
+    "title": "Libido Health",
+    "description": "Libido Health brings sexual-wellness coaching, therapy and AI-supported guidance into a private, HIPAA-compliant app. Users can also find inclusive learning resources and connect through live video sessions.",
+    "front": "/tek-assets/static/libido-potfolio-67fcdc7c8b0df90aeab1ad39b61c5fd1.webp",
+    "back": "/tek-assets/static/libido-back-24362e2983ac467cabd125f2f97d1869.webp",
+    "href": "case-studies/libido-health.html"
+  },
+  {
+    "title": "Pure Plank",
+    "description": "Pure Plank gives fitness and exercise enthusiasts a straightforward way to look after their health and stay active at home.",
+    "front": "/tek-assets/static/Pure-Plank-6ab45fef1953a122beac7d4413605b20.webp",
+    "back": "/tek-assets/static/pure-plank-back-c64f1bedde7c16dafe6d309479dfe702.webp",
+    "href": "case-studies/pure-plank.html"
+  },
+  {
+    "title": "Houze Hookup",
+    "description": "Houze Hook Up gives people looking for a home a quick, swipe-style way to browse real estate. The experience was designed to feel more engaging, with the original project reporting 3x more clicks and 10x less boredom.",
+    "front": "/tek-assets/static/houze-hookup-portfolio-6ab8e61015cc482197580aaa631b0eee.webp",
+    "back": "/tek-assets/static/houze-back-26cd526382bdc3e4bbcb2836895f5cb1.webp",
+    "href": "case-studies/houze-hookup.html"
+  },
+  {
+    "title": "SSSA",
+    "description": "SSSA is a secure, on-premise platform built for government teams working with sensitive operations. It brings role-based access, encrypted real-time communication and workflows together so agencies can collaborate and maintain oversight with more control.",
+    "front": "/tek-assets/static/sssa-front-a1d5950ce69bf3e2b5002367d922fc81.webp",
+    "back": "/tek-assets/static/sssa-back-a6bf35af7a15868f21f7f1962c2754e7.webp",
+    "href": "case-studies/sssa.html"
+  },
+  {
+    "title": "Gear Up",
+    "description": "San Jose Gear Up helps schools support student success with gamified learning, real-time progress tracking and counselor access. The goal is to make it easier for students to stay involved and for staff to see how they are doing.",
+    "front": "/tek-assets/static/gear-front-5aa93a672e45ffeffeac6e9045176b49.webp",
+    "back": "/tek-assets/static/gear-back-ccc8d217658fd379565e74546750d91e.webp",
+    "href": "case-studies/gear-up.html"
+  },
+  {
+    "title": "Hard Shoulder",
+    "description": "Hard Shoulder connects drivers and vehicle owners with roadside providers, dealers and insurers in one service. Live GPS updates, automated compliance checks and secure payments help replace manual steps with a clearer, more connected process.",
+    "front": "/tek-assets/static/hard-front-ff5f098a6d612743c0d3d13daa8b5b71.webp",
+    "back": "/tek-assets/static/hard-back-720c6d433c295569bbf312a286110c4d.webp",
+    "href": "case-studies/hard-shoulder.html"
+  },
+  {
+    "title": "Synapptic App",
+    "description": "Synapptic was designed to make mental-health support feel easier to approach, with tools for focus, sleep and stress. Mood tracking, task streaks and personalized guidance help people build routines at their own pace.",
+    "front": "/tek-assets/static/synapptic-front-e357323ba455764e6dd855bb1da14cd3.webp",
+    "back": "/tek-assets/static/synapptic-back-e58794c9fefd2d144027d06c53fc4cd2.png",
+    "href": "case-studies/synapptic.html"
+  },
+  {
+    "title": "Heet App",
+    "description": "Heet helps people discover potential matches nearby, with AI-assisted recommendations, live heat maps and privacy-conscious controls. The idea is to make meeting someone feel more natural than endless swiping.",
+    "front": "/tek-assets/static/heet-front-5388b20a9a81e9450282260440da85f9.webp",
+    "back": "/tek-assets/static/heet-back-fac58abf084954a7986960ecd35ada45.webp",
+    "href": "case-studies/heet-app.html"
+  },
+  {
+    "title": "Roll App",
+    "description": "Roll gives Jiu-Jitsu athletes a place to track training techniques, follow their progress and connect with other martial artists. It turns practice into a more engaging journey, with a community that reaches beyond one gym.",
+    "front": "/tek-assets/static/roll-front-79c77520a068f4228fb6291b2b7ef58c.webp",
+    "back": "/tek-assets/static/roll-back-92492be2121b9f33850bb1eeb930b790.webp",
+    "href": "case-studies/roll-app.html"
+  },
+  {
+    "title": "Alif Play",
+    "description": "Alif Play makes Arabic learning more engaging for children and teens through stories, games and speech practice with AI companions. Adaptive lessons and parent dashboards help families follow each learner's progress.",
+    "front": "/tek-assets/static/alif-front-072473b5d3b81b649814e553b371884c.webp",
+    "back": "/tek-assets/static/alif-back-e6eff0807fbbbf64af2ee2a39568a120.webp",
+    "href": "case-studies/alif-play.html"
+  },
+  {
+    "title": "VICI",
+    "description": "VICI brings sneaker collectors and enthusiasts together around exclusive releases. Members can explore raffles, buy or sell sneakers and keep track of their collections in one marketplace.",
+    "front": "/tek-assets/static/vici-front-9c979dddab266dc18250652a510e06b2.webp",
+    "back": "/tek-assets/static/vici-back-6f7ced1c84341e4acd5572cc91797c54.webp",
+    "href": "case-studies/vici.html"
+  },
+  {
+    "title": "Dart",
+    "description": "Dart partnered with the team on a focused social media strategy to strengthen its online presence. The work reported a threefold increase in connections and encouraged more lasting engagement.",
+    "front": "/tek-assets/static/front-dart-82094446cf86846a14eca904efc3740d.webp",
+    "back": "/tek-assets/static/back-dart-c7be68654f9429578f44d58a1092654c.webp",
+    "href": "case-studies/dart.html"
+  },
+  {
+    "title": "kinekt",
+    "description": "Kinekt helps healthcare providers gather patient feedback from different sources and make sense of it. With clearer insights, teams can respond sooner and look for ways to improve the care experience.",
+    "front": "/tek-assets/static/kinekt-new-case-5951eff9c38e2016207aa6fb366b416c.webp",
+    "back": "/tek-assets/static/kinekt-back-911bdd97dd67bedcf16be05d04e6362d.webp",
+    "href": "case-studies/kinekt.html"
+  },
+  {
+    "title": "Schology",
+    "description": "Schology brings students, parents and schools into one education platform, with the goal of helping schools keep students engaged and supported throughout their learning.",
+    "front": "/tek-assets/static/schology-feature-0cd9be2678bf3026538b8d398549f67f.webp",
+    "back": "/tek-assets/static/schology-back-22d7983fa329e0cf4572b77c91f722d8.webp",
+    "href": "case-studies/schology.html"
+  },
+  {
+    "title": "Mdrouz",
+    "description": "Mdrouz is a multi-vendor mobile marketplace created for shoppers and sellers across the GCC. It gives people a simple place to discover and manage products from different vendors.",
+    "front": "/tek-assets/static/mdrouz-e2bbcafd58dc3545473fef904d560c4b.webp",
+    "back": "/tek-assets/static/mdrouz-back-485b1f5837d26dcd14884c321caafee3.webp",
+    "href": "case-studies/mdrouz.html"
+  },
+  {
+    "title": "Yeppy",
+    "description": "Yeppy brings financial tools, bookings, retail and member-only services together in one super app. The platform is built around secure payments and a clear, easy-to-use experience for different everyday needs.",
+    "front": "/tek-assets/static/Yeppy-15b2693e5b6a177e3aa51e677af4e626.webp",
+    "back": "/tek-assets/static/Yeppy-15b2693e5b6a177e3aa51e677af4e626.webp",
+    "href": "case-studies/yeppy.html"
+  },
+  {
+    "title": "Kinder Morgan",
+    "description": "Kinterex Energy gives Kinder Morgan teams a simpler way to access live data and reports across the oil and gas business. Built with React Native and role-based access, the app is designed for quick performance and the right information for each user.",
+    "front": "/tek-assets/static/kinder-front-720a14ae70a1136cb97f47d163e0271e.webp",
+    "back": "/tek-assets/static/kinder-back-795f6b71a9ca509d547a590bd4289907.webp",
+    "href": "case-studies/kinder-morgan.html"
+  },
+  {
+    "title": "Find, Serve & Keep",
+    "description": "Find, Serve & Keep combines match-three puzzles with time-management challenges and a story-driven role-playing game. Players build their own virtual restaurant world while balancing creative choices and strategy.",
+    "front": "/tek-assets/static/FSK-ef36f9fa016e91760a49c38f32ad5161.webp",
+    "back": "/tek-assets/static/fsk-back-8d755953fa279aec60c1ff4bfe2a9333.webp",
+    "href": "case-studies/fsk.html"
+  },
+  {
+    "title": "Mobius",
+    "description": "Mobius Risk Group offers independent, multi-asset risk advice to manufacturers, clients and capital-market participants. Its work is centered on helping organizations navigate changing markets with considered guidance.",
+    "front": "/tek-assets/static/Mobius-a9b68b02975de423df2a581e07888af7.webp",
+    "back": "/tek-assets/static/mobius-back-8916a819397acb6f7a4f3a7ded56bf4b.webp",
+    "href": "case-studies/mobius.html"
+  },
+  {
+    "title": "Stop Vaping Challenge App",
+    "description": "Stop Vaping is designed to help teens and young adults cut back on nicotine and e-cigarette use. The app makes it easier to track the challenge and stay focused on healthier choices.",
+    "front": "/tek-assets/static/Stop-Vaping-7091022dd8e7e4c21ed66df5f2777f61.webp",
+    "back": "/tek-assets/static/stop-vaping-back-bc03792de54add34c1e684e57aebcdba.webp",
+    "href": "case-studies/stop-vaping.html"
+  },
+  {
+    "title": "Al Hussaini",
+    "description": "Al Hussaini Trading Company brings watches, jewelry, leather goods and writing instruments to shoppers through a Saudi Arabian marketplace. The experience brings its broad product range together in one place.",
+    "front": "/tek-assets/static/Al-Hussaini-7ebb2bb2ca6e101cff89077bfc006adf.webp",
+    "back": "/tek-assets/static/al-hussiani-back-108891107e0c26eefb0fc10396ac19b0.webp",
+    "href": "case-studies/alhussaini.html"
+  },
+  {
+    "title": "AI Project Analysis",
+    "description": "Evolution's AI project team turned a complicated development plan into a clearer roadmap. The case study reports fewer delays, sharper goals and a 60% shorter time to launch.",
+    "front": "/tek-assets/static/ai-analysis-front-7845830311d9e82526baea4c819be1b6.webp",
+    "back": "/tek-assets/static/ai-analysis-back-5a9ed6ef49ba425b557d1cc65b9199ec.webp",
+    "href": "case-studies/ai-project-analysis.html"
+  },
+  {
+    "title": "Iraqi AI Tutor",
+    "description": "Iraqi AI Tutor offers interactive lessons in Iraqi Arabic and Arabic, shaped around the national curriculum. It adapts as students learn, while dashboards help parents and teachers follow progress and spend less time piecing together updates.",
+    "front": "/tek-assets/static/iraqi-front-8f9eb6c0abd46abe0a3ceec9b013fcc4.webp",
+    "back": "/tek-assets/static/iraqi-back-113d5578dd17e936413a57d916594fc8.webp",
+    "href": "case-studies/iraqi-ai-tutor.html"
+  },
+  {
+    "title": "AI Strategy Advisor",
+    "description": "When growth slowed, the AI Strategy Advisor gave a startup timely insights and clearer next steps. The case study reports a 30% improvement in results.",
+    "front": "/tek-assets/static/ai-business-strategy-front-53997ffb98b64823b0f045a9fb83ee15.webp",
+    "back": "/tek-assets/static/ai-business-strategy-back-1f89b768b4fd930bc53e7529dd9313ad.webp",
+    "href": "case-studies/ai-business-strategy-advisor.html"
+  },
+  {
+    "title": "AI Agent- Instagram Content Strategy",
+    "description": "For a fashion brand, AI agents helped refresh its Instagram content from the ground up. The new copy, captions and visuals were credited with tripling engagement.",
+    "front": "/tek-assets/static/insta-ai-agent-front-5ce0f65f8a28d3c23006a19e57ccf61e.webp",
+    "back": "/tek-assets/static/insta-ai-agent-back-45d939ce7cc70cc7162ab5df57f09385.webp",
+    "href": "case-studies/instagram-ai-agent.html"
+  },
+  {
+    "title": "AMJ Workplace Wellness",
+    "description": "AMJ Workplace Wellness is a cross-platform fitness app for companies that care about how employee wellbeing connects with productivity and day-to-day performance.",
+    "front": "/tek-assets/static/AMJ-Workplace-Wellness-d7df7da287e29888b211a62f791b0c79.webp",
+    "back": "/tek-assets/static/amj-back-4951a05a9387d0ee4df7286e93c7fa88.webp",
+    "href": "case-studies/amj-wellness.html"
+  },
+  {
+    "title": "Rodeo",
+    "description": "Rodeo Social gives teams a more interactive way to manage social media, helping bring the moving parts of a busy presence into one place.",
+    "front": "/tek-assets/static/Rodeo-b9267c2e104d319cd4f8f2f19cad7cce.webp",
+    "back": "/tek-assets/static/Rodeo-b9267c2e104d319cd4f8f2f19cad7cce.webp",
+    "href": "case-studies/rodeo.html"
+  },
+  {
+    "title": "Truth GPT",
+    "description": "TruthGPT is an AI-powered mobile app that lets people ask questions through a chatbot and explore information presented with transparency and balance.",
+    "front": "/tek-assets/static/Truth_gpt-daeb15abc302c450f096fde5d34cc949.webp",
+    "back": "/tek-assets/static/Truth_gpt-daeb15abc302c450f096fde5d34cc949.webp",
+    "href": "case-studies/truth-gpt.html"
+  },
+  {
+    "title": "C-More",
+    "description": "C-More brings construction supplies online, giving stores and builders a more direct way to handle purchasing. The project focuses on simplifying procurement and making the process easier to use.",
+    "front": "/tek-assets/static/Cmore-a72b1a22036aa984459cc69154be40f3.webp",
+    "back": "/tek-assets/static/Cmore-a72b1a22036aa984459cc69154be40f3.webp",
+    "href": "case-studies/cmore.html"
+  },
+  {
+    "title": "Teemates",
+    "description": "TeeMates is a social app where golfers can connect, make friends and share stories through tee times, wherever their golfing buddies may be.",
+    "front": "/tek-assets/static/TeeMates-a7dd3cfee5002350cd3d075ddbfe6d9c.webp",
+    "back": "/tek-assets/static/TeeMates-a7dd3cfee5002350cd3d075ddbfe6d9c.webp",
+    "href": "case-studies/teemates.html"
+  },
+  {
+    "title": "Ether Legends",
+    "description": "Ether Legends is a blockchain trading-card game built around collectible NFTs and play-to-earn mechanics. Players can compete for trophies and claim rewards by winning matches.",
+    "front": "/tek-assets/static/Ether-Legends-7f5375de7497108b224099628da7515a.webp",
+    "back": "/tek-assets/static/Ether-Legends-7f5375de7497108b224099628da7515a.webp",
+    "href": "case-studies/ether-legends.html"
+  },
+  {
+    "title": "Milocare",
+    "description": "MiloCare+ aims to make health-record management feel more connected and less complicated for patients. The platform brings their information into a smoother experience.",
+    "front": "/tek-assets/static/milocare-ebd5d3f2fd5aaf695cb85a20932ea3ea.webp",
+    "back": "/tek-assets/static/milocare-ebd5d3f2fd5aaf695cb85a20932ea3ea.webp",
+    "href": "case-studies/milocare.html"
+  },
+  {
+    "title": "Point2 Design",
+    "description": "Point 2 Design helps businesses move customized orders into a digital workflow. The platform is focused on making order handling clearer and easier to manage.",
+    "front": "/tek-assets/static/point2-design-dc1736ca7a8d2c962d1f8aa9cb6d5808.webp",
+    "back": "/tek-assets/static/point2-design-dc1736ca7a8d2c962d1f8aa9cb6d5808.webp",
+    "href": "case-studies/point2-design.html"
+  },
+  {
+    "title": "Peanut Butter",
+    "description": "Peanut Butter Park helps dog owners across the United States connect with other pet parents, find nearby resources and receive real-time safety alerts, all in one app.",
+    "front": "/tek-assets/static/Peanut-Butter-a1ec857163f10ce7fd5fa0e7930eb824.webp",
+    "back": "/tek-assets/static/Peanut-Butter-a1ec857163f10ce7fd5fa0e7930eb824.webp",
+    "href": "case-studies/peanut-butter.html"
+  },
+  {
+    "title": "Our Chat",
+    "description": "OurChat is a paid chat service that makes it easy to reach a range of professionals when you need their guidance.",
+    "front": "/tek-assets/static/our-chat-7821c8729be8301b204cb77f17666c48.webp",
+    "back": "/tek-assets/static/our-chat-7821c8729be8301b204cb77f17666c48.webp",
+    "href": "case-studies/our-chat.html"
+  },
+  {
+    "title": "Reck'N",
+    "description": "Reck'N brings a fresh mobile experience to dining out, rethinking how people discover and enjoy restaurants. The project set out to make the digital side of a meal feel more thoughtful.",
+    "front": "/tek-assets/static/reck-n-1f8b51751c733af203514c19b7c6ab75.webp",
+    "back": "/tek-assets/static/reck-n-1f8b51751c733af203514c19b7c6ab75.webp",
+    "href": "case-studies/reck-n-case.html"
+  },
+  {
+    "title": "Revcoin",
+    "description": "Rev Coin uses blockchain technology to explore a stock-based approach to employee benefits. The project brings digital assets and workplace rewards into one solution.",
+    "front": "/tek-assets/static/Rev-Coin-case-study-image-04686894a3b47de890856f49b80e1a5c.webp",
+    "back": "/tek-assets/static/Rev-Coin-case-study-image-04686894a3b47de890856f49b80e1a5c.webp",
+    "href": "case-studies/rev-coin.html"
+  },
+  {
+    "title": "Onsite Social",
+    "description": "OnSite Social helps people make meaningful connections with others nearby. By linking the physical and digital worlds through real-time location, it gives people another way to connect as they move through their day.",
+    "front": "/tek-assets/static/Onsite-ef3a55ac267973998dbab3bca2f2c736.webp",
+    "back": "/tek-assets/static/Onsite-ef3a55ac267973998dbab3bca2f2c736.webp",
+    "href": "case-studies/onsite.html"
+  },
+  {
+    "title": "High Def Events",
+    "description": "HDE App brings digital auctions into one place, with tools for teams to create product videos that help viewers get a better look before placing a bid.",
+    "front": "/tek-assets/static/High-Def-Events-a322bf992e89a0d5df76cd64b03c97d0.webp",
+    "back": "/tek-assets/static/High-Def-Events-a322bf992e89a0d5df76cd64b03c97d0.webp",
+    "href": "case-studies/hde.html"
+  },
+  {
+    "title": "Project Impact",
+    "description": "Project Impact's S.E.L.F web app is designed to help students, teachers and parents keep their work on track. The goal is to make tasks more organized and support productivity for everyone involved.",
+    "front": "/tek-assets/static/Project-Impact-b040f4a96670af6fc8544bf8b960960b.webp",
+    "back": "/tek-assets/static/Project-Impact-b040f4a96670af6fc8544bf8b960960b.webp",
+    "href": "case-studies/impact.html"
+  },
+  {
+    "title": "Soundly",
+    "description": "Soundly gives music lovers a way to stream millions of songs from emerging artists and discover new voices through the app.",
+    "front": "/tek-assets/static/Soundly-6f46a71cce49cb7ac3a358756a10f870.webp",
+    "back": "/tek-assets/static/Soundly-6f46a71cce49cb7ac3a358756a10f870.webp",
+    "href": "case-studies/soundly.html"
+  },
+  {
+    "title": "Nurse Practitioner",
+    "description": "The Nurse Practitioner app was built to bring technology into healthcare in a helpful, accessible way. Its focus is on making the experience work better for the people using the service.",
+    "front": "/tek-assets/static/Nurse-practitioner-7d9b8e9e65b72de2a328a10b63be39f3.webp",
+    "back": "/tek-assets/static/Nurse-practitioner-7d9b8e9e65b72de2a328a10b63be39f3.webp",
+    "href": "case-studies/nurse-practitioners.html"
+  },
+  {
+    "title": "Save & Win",
+    "description": "Save & Win encourages users to set money aside while finding ways to make their budgets go further. By comparing the prices of favorite products, people can spot deals and earn rewards along the way.",
+    "front": "/tek-assets/static/Save-Win-8f7efc5871f8ddc1e57d3cad63a38134.webp",
+    "back": "/tek-assets/static/Save-Win-8f7efc5871f8ddc1e57d3cad63a38134.webp",
+    "href": "case-studies/save-win.html"
+  },
+  {
+    "title": "Parcheesi Cash",
+    "description": "Parcheesi Cash brings the classic Parcheesi board game to online multiplayer play. Friends and families can meet around a familiar game, wherever they are.",
+    "front": "/tek-assets/static/Parcheesi-Cash-12e0dbe931e65112257163e15d85e4a0.webp",
+    "back": "/tek-assets/static/Parcheesi-Cash-12e0dbe931e65112257163e15d85e4a0.webp",
+    "href": "case-studies/parcheesi.html"
+  },
+  {
+    "title": "Selah",
+    "description": "Selah is a social app for staying close to friends and family. Chat, conversation and shared media help people keep in touch in one dedicated place.",
+    "front": "/tek-assets/static/Selah-c668082de800579542321c7f6eb10606.webp",
+    "back": "/tek-assets/static/Selah-c668082de800579542321c7f6eb10606.webp",
+    "href": "case-studies/saleh.html"
+  },
+  {
+    "title": "Stock n Ship",
+    "description": "Stock n Ship gives businesses a clearer way to manage inventory, orders, product supplies and customer returns through easy-to-use portals.",
+    "front": "/tek-assets/static/Stock-n-Ship-362478b9193a8dd09ca631c6837c2f6b.webp",
+    "back": "/tek-assets/static/Stock-n-Ship-362478b9193a8dd09ca631c6837c2f6b.webp",
+    "href": "case-studies/stock-ship.html"
+  },
+  {
+    "title": "MoCuts",
+    "description": "MoCuts Pro lets customers find registered barbers and beauty professionals, then book everyday grooming services through an online marketplace.",
+    "front": "/tek-assets/static/MoCuts-503ae546a2686e66ec20788db3a3b038.webp",
+    "back": "/tek-assets/static/MoCuts-503ae546a2686e66ec20788db3a3b038.webp",
+    "href": "case-studies/mocuts.html"
+  },
+  {
+    "title": "NDE Offshore",
+    "description": "NDE Offshore is a Swedish offshore company founded in 2005, working across Sweden, Europe and the Middle East. The team brings offshore experience to clients in each of these markets.",
+    "front": "/tek-assets/static/NDE-Offshore-16e5dd8df4d9638bc42720cb5cffbd2f.webp",
+    "back": "/tek-assets/static/NDE-Offshore-16e5dd8df4d9638bc42720cb5cffbd2f.webp",
+    "href": "case-studies/nde.html"
+  },
+  {
+    "title": "Smart ID",
+    "description": "SmartID was shaped in close collaboration with the client, with one simple goal: make a secure app that feels quick and easy to use.",
+    "front": "/tek-assets/static/Smart-ID-038c5ba29281adcae395701a34d2c0a2.webp",
+    "back": "/tek-assets/static/Smart-ID-038c5ba29281adcae395701a34d2c0a2.webp",
+    "href": "case-studies/smartID.html"
+  },
+  {
+    "title": "Equitrip",
+    "description": "Equitrip helps horse owners, transport companies and other industry partners coordinate horse journeys more easily. The platform gives everyone involved a place to connect and work together.",
+    "front": "/tek-assets/static/Equitrip-41db5739d048ae110d99b83aa2ce50ee.webp",
+    "back": "/tek-assets/static/Equitrip-41db5739d048ae110d99b83aa2ce50ee.webp",
+    "href": "case-studies/equi-trip.html"
+  },
+  {
+    "title": "kush-Me",
+    "description": "Kush Me helps people connect with nearby marijuana dispensaries through a simple, location-based mobile app.",
+    "front": "/tek-assets/static/kush-Me-362180746a7e7d796cb5252754075b9d.webp",
+    "back": "/tek-assets/static/kush-Me-362180746a7e7d796cb5252754075b9d.webp",
+    "href": "case-studies/kush-me.html"
+  },
+  {
+    "title": "Passion Painting",
+    "description": "Passion Painting offers a single place to arrange interior and exterior painting work. The team takes on projects across the home, helping clients find the right service for a fresh coat or a full refresh.",
+    "front": "/tek-assets/static/Passion-Painting-64e99c996f50dce0d744bea83b26baf3.webp",
+    "back": "/tek-assets/static/Passion-Painting-64e99c996f50dce0d744bea83b26baf3.webp",
+    "href": "case-studies/passion-painting.html"
+  },
+  {
+    "title": "Into Go",
+    "description": "Into Go helps people find things to do nearby, from local attractions and events to places to eat and other fun experiences.",
+    "front": "/tek-assets/static/Into-Go-016525282e2249aeb748a78d0eb9728a.webp",
+    "back": "/tek-assets/static/Into-Go-016525282e2249aeb748a78d0eb9728a.webp",
+    "href": "case-studies/intogo.html"
+  },
+  {
+    "title": "qRoll",
+    "description": "qRoll connects talented people, including models and photographers, with recruiters looking for their skills. Built for Talpool, the app helps users discover opportunities and find work.",
+    "front": "/tek-assets/static/qRoll-105633e74736dbeb643224ce28757ccb.webp",
+    "back": "/tek-assets/static/qRoll-105633e74736dbeb643224ce28757ccb.webp",
+    "href": "case-studies/qRoll.html"
+  },
+  {
+    "title": "Button Smasher App",
+    "description": "ButtonSmasher gives gaming fans a place to read and share ratings and reviews, while keeping up with news from across the game industry.",
+    "front": "/tek-assets/static/Button-Smasher-App-0565f0fc714c3e6bb830ba38ce6252e1.webp",
+    "back": "/tek-assets/static/Button-Smasher-App-0565f0fc714c3e6bb830ba38ce6252e1.webp",
+    "href": "case-studies/buttonsmasher.html"
+  },
+  {
+    "title": "Beach Bandits App",
+    "description": "Beach Bandits makes a beach day easier to plan, with one place to find rental gear and accessories for the shore.",
+    "front": "/tek-assets/static/Beach-Bandits-App-39268f337c69135f1ff85b10b83a1567.webp",
+    "back": "/tek-assets/static/Beach-Bandits-App-39268f337c69135f1ff85b10b83a1567.webp",
+    "href": "case-studies/beach-bandits.html"
+  },
+  {
+    "title": "Novelcraft",
+    "description": "NovelCraft turns the world of Beautiful Disaster into a story-driven game where players step into familiar characters' shoes and make choices that shape their path.",
+    "front": "/tek-assets/static/Novelcraft-c5ca9680a5df9d64e4822d3560012b31.webp",
+    "back": "/tek-assets/static/Novelcraft-c5ca9680a5df9d64e4822d3560012b31.webp",
+    "href": "case-studies/novelcraft.html"
+  },
+  {
+    "title": "Arrow Recovery App",
+    "description": "Arrow Recovery is an ecommerce marketplace for buying and selling catalytic converters. It brings both sides of the transaction together in one place, with a focus on making the process easier to navigate.",
+    "front": "/tek-assets/static/Arrow-Recovery-App-3f351dfd3d08698d5a4ac2762d2a4ca9.webp",
+    "back": "/tek-assets/static/Arrow-Recovery-App-3f351dfd3d08698d5a4ac2762d2a4ca9.webp",
+    "href": "case-studies/arrow-recovery.html"
+  },
+  {
+    "title": "Picture Pick",
+    "description": "Picture Pick began with a lighthearted thought: what if two things people love came together in one experience? The project explores how a simple idea can turn into something memorable.",
+    "front": "/tek-assets/static/Picture-Pick-8a775ac37a3a8a892c085422a1daf385.webp",
+    "back": "/tek-assets/static/Picture-Pick-8a775ac37a3a8a892c085422a1daf385.webp",
+    "href": "case-studies/picture-pick.html"
+  },
+  {
+    "title": "I Remembered",
+    "description": "iRemembered lets people schedule messages for later, using a ready-made template or writing something personal in their own words. It gives thoughtful notes a way to reach someone at just the right time.",
+    "front": "/tek-assets/static/I-Remembered-eff27fd1b77f58d2e9e361a457a6a913.webp",
+    "back": "/tek-assets/static/I-Remembered-eff27fd1b77f58d2e9e361a457a6a913.webp",
+    "href": "case-studies/iremembered.html"
+  },
+  {
+    "title": "True Vine Media",
+    "description": "True Vine Media starts from the idea that communities grow stronger when people stay connected. The platform is designed to make sharing and working together feel more natural.",
+    "front": "/tek-assets/static/True-Vine-Media-44f541e5c9dda05cefadfa0ff98d6b4d.webp",
+    "back": "/tek-assets/static/True-Vine-Media-44f541e5c9dda05cefadfa0ff98d6b4d.webp",
+    "href": "case-studies/true-vine-media.html"
+  },
+  {
+    "title": "Select Dealer Website",
+    "description": "Select Dealer Service works alongside dealerships with income-building opportunities, practical support and training. The goal is a lasting partnership that helps clients serve their customers well.",
+    "front": "/tek-assets/static/Select-Dealer-4ba2dfc4500061a241aa119ea400e85c.webp",
+    "back": "/tek-assets/static/Select-Dealer-4ba2dfc4500061a241aa119ea400e85c.webp",
+    "href": "case-studies/select-dealer.html"
+  },
+  {
+    "title": "Martbook",
+    "description": "Mart Book helps farmers browse regional markets and buy or sell livestock in three simple steps. It brings local trading options into a simpler mobile experience.",
+    "front": "/tek-assets/static/Martbook-28587bd11f03bd568331f3f105d47d7d.webp",
+    "back": "/tek-assets/static/Martbook-28587bd11f03bd568331f3f105d47d7d.webp",
+    "href": "case-studies/martbook.html"
+  },
+  {
+    "title": "Talpool",
+    "description": "It's often said that two heads are better than one, and Talpool puts that idea into practice by helping talented people, such as models and photographers, connect with recruiters and find opportunities.",
+    "front": "/tek-assets/static/Talpool-5534607799c5d11b5d985509a0f75994.webp",
+    "back": "/tek-assets/static/Talpool-5534607799c5d11b5d985509a0f75994.webp",
+    "href": "case-studies/talpool.html"
+  },
+  {
+    "title": "DreamEnergy",
+    "description": "DreamEnergy connects businesses with certified energy professionals who can offer independent advice and support before and after a sale.",
+    "front": "/tek-assets/static/DreamEnergy-abdf116dd7322c26fb76c3cc33a0c3e2.webp",
+    "back": "/tek-assets/static/DreamEnergy-abdf116dd7322c26fb76c3cc33a0c3e2.webp",
+    "href": "case-studies/DreamEnergy.html"
+  },
+  {
+    "title": "RE4-Sale-Signs",
+    "description": "Re-Installer is a modern platform created to help real estate professionals extend their capabilities. Its scalable, secure foundation is designed to support a growing range of tools and day-to-day needs.",
+    "front": "/tek-assets/static/RE4-Sale-Signs-e3697456f006a80f3991d4dcae602e26.webp",
+    "back": "/tek-assets/static/RE4-Sale-Signs-e3697456f006a80f3991d4dcae602e26.webp",
+    "href": "case-studies/RE4-Sale-Signs.html"
+  },
+  {
+    "title": "Muirfield",
+    "description": "Muirfield looks at how technology can help real estate investors turn strategy into sustainable returns. The project brings market information and analysis closer to the decisions teams need to make.",
+    "front": "/tek-assets/static/Muirfield-2c93a5ab7cfbe898ec8083a1a2f760dd.webp",
+    "back": "/tek-assets/static/Muirfield-2c93a5ab7cfbe898ec8083a1a2f760dd.webp",
+    "href": "case-studies/muirfield.html"
+  },
+  {
+    "title": "UNA",
+    "description": "The University of North Alabama is known for helping students grow into exceptional graduates. This project reflects the university's role in preparing people for what comes next.",
+    "front": "/tek-assets/static/UNA-31ec15630ce381a528c1f1172a1e75fd.webp",
+    "back": "/tek-assets/static/UNA-31ec15630ce381a528c1f1172a1e75fd.webp",
+    "href": "case-studies/una-app.html"
+  },
+  {
+    "title": "B.O.B",
+    "description": "B.O.B makes it easy for businesses to create an online listing and become a useful local guide for the people they want to reach. It brings business discovery into a simple app experience.",
+    "front": "/tek-assets/static/B.O.B-e967b1177588094259eaf418799b476c.webp",
+    "back": "/tek-assets/static/B.O.B-e967b1177588094259eaf418799b476c.webp",
+    "href": "case-studies/bob-app.html"
+  },
+  {
+    "title": "Veteran App",
+    "description": "The Veteran App connects U.S. veterans with services and facilities that can support them as they settle back into civilian life. It was designed around one clear goal: helping veterans find the assistance they need.",
+    "front": "/tek-assets/static/Veteran-App-2e5e68960e0529e7afa27feb235a845e.webp",
+    "back": "/tek-assets/static/Veteran-App-2e5e68960e0529e7afa27feb235a845e.webp",
+    "href": "case-studies/veteran-app.html"
+  },
+  {
+    "title": "Smackback",
+    "description": "Smackback takes the hassle out of planning messages in advance. Write a message when it comes to mind, choose when it should go out, and let the app handle the timing.",
+    "front": "/tek-assets/static/Smackback-1532a829a0d27abc7e572813a485342f.webp",
+    "back": "/tek-assets/static/Smackback-1532a829a0d27abc7e572813a485342f.webp",
+    "href": "case-studies/smackback.html"
+  },
+  {
+    "title": "Oz Leasing",
+    "description": "Oz Leasing's website project focused on creating a polished, secure experience with room to grow. The team brought design and development together to support performance and long-term flexibility.",
+    "front": "/tek-assets/static/Oz-Leasing-744402995fbc91bb1c1394c4037503e2.webp",
+    "back": "/tek-assets/static/Oz-Leasing-744402995fbc91bb1c1394c4037503e2.webp",
+    "href": "case-studies/Oz-Leasing.html"
+  },
+  {
+    "title": "Moodbe",
+    "description": "MoodBe uses people's moods and interests to introduce them to like-minded people. As a dating app, it is designed to help matches grow from shared passions and how users feel.",
+    "front": "/tek-assets/static/Moodbe-710742eee28ce9861451564efbd9ad83.webp",
+    "back": "/tek-assets/static/Moodbe-710742eee28ce9861451564efbd9ad83.webp",
+    "href": "case-studies/moodbe.html"
+  }
+]

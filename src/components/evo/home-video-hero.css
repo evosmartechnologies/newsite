@@ -1,0 +1,33 @@
+/* Full-viewport VEX video hero — homepage only. */
+.liquid-glass{background:rgba(0,0,0,.4);background-blend-mode:luminosity;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);border:none;box-shadow:inset 0 1px 1px rgba(255,255,255,.1);position:relative;overflow:hidden}
+.liquid-glass::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.4px;background:linear-gradient(180deg,rgba(255,255,255,.3) 0%,rgba(255,255,255,.1) 20%,rgba(255,255,255,0) 40%,rgba(255,255,255,0) 60%,rgba(255,255,255,.1) 80%,rgba(255,255,255,.3) 100%);-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.home-video-hero{position:relative;display:flex;flex-direction:column;width:100%;height:100vh;height:100svh;overflow:hidden;background:#000;color:#fff;font-family:"Inter",sans-serif}
+.home-video-hero-video{position:absolute;z-index:0;inset:0;width:100%;height:100%;max-width:none;object-fit:cover}
+.home-video-navbar,.home-video-hero-content{position:relative;z-index:1;padding-inline:24px}
+.home-video-navbar{flex:none;padding-top:24px}
+.home-video-navbar-bar{display:flex;align-items:center;justify-content:space-between;padding:8px 16px;border-radius:12px}
+.home-video-logo{font-size:24px;font-weight:600;line-height:1.35;letter-spacing:-.04em;color:#fff}
+.home-video-nav-links{display:none;align-items:center;gap:32px;font-size:14px;color:#fff}
+.home-video-nav-links a{transition:color 200ms}.home-video-nav-links a:hover{color:#d1d5db}
+.home-video-nav-chat{padding:8px 24px;border-radius:8px;background:#fff;color:#000;font-size:14px;font-weight:500;line-height:1.5;transition:background 200ms}
+.home-video-nav-chat:hover{background:#f3f4f6}
+.home-video-hero-content{flex:1;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:48px}
+.home-video-hero-grid{width:100%}
+.home-video-hero-title{margin:0 0 16px;color:#fff;font-family:"Inter",sans-serif;font-size:36px;font-weight:400;line-height:1.08;letter-spacing:-.04em}
+.home-video-hero-line{display:block}
+.home-video-hero-char{display:inline-block;transition-property:opacity,transform;transition-timing-function:ease;will-change:opacity,transform}
+.home-video-hero-subheading{max-width:620px;margin-bottom:20px;color:#d1d5db;font-size:16px;line-height:1.55}
+.home-video-hero-subheading p{color:inherit;font-size:inherit;line-height:inherit}
+.home-video-hero-actions{display:flex;flex-wrap:wrap;gap:16px}
+.home-video-button{display:inline-flex;align-items:center;justify-content:center;padding:12px 32px;border-radius:8px;font-size:16px;font-weight:500;line-height:1.5;transition:color 200ms,background 200ms,border-color 200ms}
+.home-video-button-primary{background:#fff;color:#000}.home-video-button-primary:hover{background:#f3f4f6}
+.home-video-button-glass{border:1px solid rgba(255,255,255,.2);color:#fff}.home-video-button-glass:hover{border-color:#fff;background:#fff;color:#000}
+.home-video-hero-tag-wrap{display:flex;align-items:flex-end;justify-content:flex-start;margin-top:24px}
+.home-video-hero-tag{padding:12px 24px;border:1px solid rgba(255,255,255,.2);border-radius:12px;color:#fff;font-size:18px;font-weight:300;line-height:1.4;white-space:nowrap}
+.home-video-hero a:focus-visible{outline-color:#fff}
+@media(min-width:768px){.home-video-navbar,.home-video-hero-content{padding-inline:48px}.home-video-nav-links{display:flex}.home-video-hero-title{font-size:48px}.home-video-hero-subheading{font-size:18px}.home-video-hero-tag{font-size:20px}}
+@media(min-width:1024px){.home-video-navbar,.home-video-hero-content{padding-inline:64px}.home-video-hero-content{padding-bottom:64px}.home-video-hero-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:end;gap:48px}.home-video-hero-title{font-size:60px}.home-video-hero-tag-wrap{justify-content:flex-end;margin-top:0}.home-video-hero-tag{font-size:24px}}
+@media(min-width:1280px){.home-video-hero-title{font-size:72px}}
+@media(max-width:380px){.home-video-hero-title{font-size:32px}.home-video-nav-chat{padding-inline:18px}.home-video-hero-tag{padding-inline:18px;font-size:16px}}
+@media(max-height:680px) and (min-width:768px){.home-video-hero-title{font-size:44px}.home-video-hero-content{padding-bottom:32px}.home-video-hero-tag-wrap{margin-top:16px}}
+@media(prefers-reduced-motion:reduce){.home-video-hero-char,.home-video-hero .transition-opacity{transition-duration:1ms!important;transition-delay:0ms!important}}
