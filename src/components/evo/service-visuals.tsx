@@ -28,5 +28,9 @@ export default function ServiceFeatureVisual({ service }: { service: ServiceCont
     return <div className="evo-talent-visual"><div><SmartImage src={secondaryImage} alt={secondaryImageAlt} /></div><span>EVO / TALENT</span><blockquote>“A career with direction beats a calendar without one.”</blockquote><div className="evo-talent-path"><i />Position<i />Partner<i />Grow</div></div>;
   }
 
+  if (slug === "ai-solutions-automation") {
+    return <div className="evo-ai-visual"><div className="evo-ai-visual-image"><SmartImage src={secondaryImage} alt={secondaryImageAlt} /></div><div className="evo-ai-visual-board"><span>EVO / RESPONSIBLE AUTOMATION</span><strong>Human intent.<br />Smarter flow.</strong><div><i>01 / APPROVED INPUT</i><i>02 / TESTED ACTION</i><i>03 / HUMAN REVIEW</i></div></div></div>;
+  }
+
   return <div className="evo-production-visual"><div className="evo-production-frame"><SmartImage src={service.image} alt={service.imageAlt} /><span><i /> REC&nbsp;&nbsp; 4K / 24FPS</span><b>EVO ORIGINALS</b></div><div className="evo-production-timeline"><span>01 / CONCEPT</span><span>02 / CAPTURE</span><span>03 / FINISH</span></div></div>;
 }

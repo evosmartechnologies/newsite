@@ -1,7 +1,10 @@
 import Link from "next/link";
-import { serviceList } from "./service-data";
+import { serviceCategories } from "./service-tree-data";
 import { ProcessSteps } from "./cards";
 import { ArrowIcon, EvoButton, Eyebrow, FaqList, FinalCta, Reveal, SectionHeading, SmartImage } from "./ui";
+
+const orbitLabels = ["Brand", "Digital", "Growth", "Content", "Creators", "Talent", "Production", "AI"];
+const subserviceCount = serviceCategories.reduce((total, category) => total + category.services.length, 0);
 
 const faqs = [
   { question: "Which service should we start with?", answer: "Start with the business outcome, not a predetermined deliverable. If the challenge is differentiation, begin with brand strategy; if the journey is broken, begin with UX; if discovery is the issue, begin with search. We can help identify the highest-value starting point in an initial conversation." },
@@ -12,19 +15,62 @@ const faqs = [
 export default function ServicesOverview() {
   return (
     <main id="main" className="evo-page evo-services-page">
-      <section className="evo-services-hero"><div className="evo-shell">
-        <div className="evo-services-hero-grid"><div><Eyebrow>Services & expertise</Eyebrow><h1>One partner.<br /><span>Every discipline</span><br />your next move needs.</h1></div><div><p>Evo Smart Technologies connects strategy, creative work and digital delivery. Choose a focused service or bring us a broader business challenge that needs several disciplines working together.</p><EvoButton href="#service-index" variant="dark">Find your expertise</EvoButton></div></div>
-        <div className="evo-services-hero-visual">
-          <div className="evo-services-hero-photo"><SmartImage src="/images/studio/studio.webp" alt="Creative team environment for connected digital expertise" priority sizes="(max-width: 800px) 100vw, 58vw" /><span>CONNECTED THINKING / DUBAI</span></div>
-          <div className="evo-services-hero-small"><SmartImage src="/images/studio/service-brand.webp" alt="Digital brand content creation tools" priority sizes="(max-width: 800px) 50vw, 22vw" /></div>
-          <div className="evo-services-hero-card"><span>07</span><p>Specialist services.<br />One shared standard.</p><div>Strategy<br />Creative<br />Technology<br />Growth</div></div>
+      <section className="evo-services-hero evo-services-hero-premium">
+        <div className="evo-shell">
+          <div className="evo-services-hero-grid">
+            <div className="evo-services-hero-copy">
+              <Eyebrow light>Services & expertise / Dubai, UAE</Eyebrow>
+              <h1>Big ambitions.<br /><span>Connected expertise.</span></h1>
+              <p>Bring the right specialists around your next move. From brand and digital to growth, production and AI, our services work better together.</p>
+              <div className="evo-services-hero-actions">
+                <EvoButton href="#service-index" variant="lime">Explore our services</EvoButton>
+                <Link href="/contact/" className="evo-services-hero-contact">Tell us what you’re planning <ArrowIcon /></Link>
+              </div>
+            </div>
+            <div className="evo-services-hero-art" aria-hidden="true">
+              <div className="evo-services-art-grid" />
+              <div className="evo-services-art-orbit evo-services-art-orbit-outer" />
+              <div className="evo-services-art-orbit evo-services-art-orbit-inner" />
+              <div className="evo-services-art-core"><span>EVO</span><i>STRATEGY / CREATIVE / TECHNOLOGY</i></div>
+              {orbitLabels.map((label, index) => (
+                <span key={label} className={`evo-services-art-label is-${index + 1}`}>{label}</span>
+              ))}
+              <div className="evo-services-art-caption"><i /> ONE TEAM / MANY WAYS FORWARD</div>
+            </div>
+          </div>
+          <div className="evo-services-hero-stats">
+            <div><strong>{String(serviceCategories.length).padStart(2, "0")}</strong><span>connected disciplines</span></div>
+            <div><strong>{String(subserviceCount).padStart(2, "0")}</strong><span>specialist services</span></div>
+            <div><strong>01</strong><span>team around your goals</span></div>
+          </div>
         </div>
-      </div></section>
+      </section>
 
-      <section className="evo-section evo-service-index" id="service-index"><div className="evo-shell">
-        <SectionHeading eyebrow="Explore the team" title="Specialist when you need it. Connected when it counts." copy="Every service has its own craft and process. All of them share Evo’s commitment to clarity, quality and commercial usefulness." />
-        <div className="evo-service-index-list">{serviceList.map((service, index) => <Link href={`/services/${service.slug}/`} key={service.slug} className={`is-${service.accent}`}><span>{String(index + 1).padStart(2, "0")}</span><div><h2>{service.shortName}</h2><p>{service.menuLabel}</p></div><div className="evo-service-index-image"><SmartImage src={service.image} alt="" sizes="180px" /></div><i><ArrowIcon /></i></Link>)}</div>
-      </div></section>
+      <section className="evo-section evo-service-index" id="service-index">
+        <div className="evo-shell">
+          <SectionHeading eyebrow="Explore our expertise" title="Find the right team for the work ahead." copy={`Eight connected disciplines. ${subserviceCount} specialist services. Choose one focused capability or bring us the bigger brief.`} />
+          <div className="evo-service-category-grid">
+            {serviceCategories.map((category, index) => (
+              <article className="evo-service-category-card" key={category.slug} style={{ animationDelay: `${index * 65}ms` }}>
+                <div className="evo-service-category-topline">
+                  <span>{String(index + 1).padStart(2, "0")} / {String(category.services.length).padStart(2, "0")} SERVICES</span>
+                  <Link href={`/services/${category.slug}/`} aria-label={`Explore ${category.name}`}><ArrowIcon /></Link>
+                </div>
+                <h2><Link href={`/services/${category.slug}/`}>{category.name}</Link></h2>
+                <p>{category.summary}</p>
+                <ul>
+                  {category.services.map((service) => (
+                    <li key={service.slug}>
+                      <Link href={`/services/${category.slug}/${service.slug}/`}><span>{service.name}</span><ArrowIcon /></Link>
+                    </li>
+                  ))}
+                </ul>
+                <Link href={`/services/${category.slug}/`} className="evo-service-category-overview">Explore the discipline <ArrowIcon /></Link>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
 
       <section className="evo-section evo-engagements"><div className="evo-shell"><SectionHeading eyebrow="Ways to work together" title="The right shape for the challenge." copy="No preset packages or unnecessary layers. We build the engagement around the outcome, your internal capability and the pace you need." /><div className="evo-engagement-grid">
         <Reveal><article><span>01 / FOCUSED PROJECT</span><h3>Solve one important thing well.</h3><p>A defined brand, website, campaign or production scope with clear deliverables, milestones and a focused team.</p><ul><li>New identity or rebrand</li><li>Website design and build</li><li>Campaign or content production</li></ul><EvoButton href="/contact/" variant="outline">Discuss a project</EvoButton></article></Reveal>

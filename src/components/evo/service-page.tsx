@@ -2,7 +2,9 @@ import Link from "next/link";
 import type { ServiceContent } from "./service-data";
 import { servicePages } from "./service-data";
 import { ProcessSteps, RelatedServices } from "./cards";
+import ServicePortfolio from "./service-portfolio";
 import ServiceFeatureVisual from "./service-visuals";
+import { getServiceCategory } from "./service-tree-data";
 import { EvoButton, Eyebrow, FaqList, FinalCta, Reveal, SectionHeading, SmartImage, TextLink } from "./ui";
 
 const workLinks: Partial<Record<ServiceContent["slug"], string>> = {
@@ -15,6 +17,7 @@ const workLinks: Partial<Record<ServiceContent["slug"], string>> = {
 
 export default function ServicePage({ service }: { service: ServiceContent }) {
   const related = service.related.map((slug) => servicePages[slug]);
+  const category = getServiceCategory(service.slug);
   return (
     <main id="main" className={`evo-page evo-service-page evo-accent-${service.accent} evo-service-${service.slug}`}>
       <section className="evo-service-hero">
@@ -41,6 +44,11 @@ export default function ServicePage({ service }: { service: ServiceContent }) {
         <Reveal className="evo-service-intro-copy"><p>{service.introCopy}</p><ul>{service.introPoints.map((point) => <li key={point}><span>✓</span>{point}</li>)}</ul></Reveal>
       </div></section>
 
+      {category && <section className="evo-section evo-subservice-index"><div className="evo-shell">
+        <SectionHeading eyebrow="Specialist services" title={`Explore ${category.name.toLowerCase()}.`} copy="Choose a focused service, or connect several disciplines around one clear brief." />
+        <div className="evo-subservice-index-grid">{category.services.map((item, index) => <Link href={`/services/${category.slug}/${item.slug}/`} key={item.slug}><span>0{index + 1} / {category.name}</span><h3>{item.name}</h3><p>{item.promise}</p><i>Explore service ↗</i></Link>)}</div>
+      </div></section>}
+
       <section className="evo-section evo-capabilities" id="expertise"><div className="evo-shell">
         <SectionHeading eyebrow="What we do" title={service.capabilitiesTitle} copy={service.capabilitiesCopy} />
         <div className="evo-capability-grid">{service.capabilities.map((capability, index) => <Reveal key={capability.title}><article><span>{String(index + 1).padStart(2, "0")}</span><h3>{capability.title}</h3><p>{capability.copy}</p><i aria-hidden="true">↗</i></article></Reveal>)}</div>
@@ -57,6 +65,18 @@ export default function ServicePage({ service }: { service: ServiceContent }) {
         <SectionHeading eyebrow={service.showcase.label} title="See the thinking in context." copy="An illustrative Evo concept showing how this discipline can become a coherent, real-world experience." />
         <Reveal className="evo-showcase-card"><div className="evo-showcase-media"><SmartImage src={service.showcase.image} alt={service.showcase.imageAlt} /></div><div className="evo-showcase-copy"><span>EVO CONCEPT</span><h3>{service.showcase.title}</h3><p>{service.showcase.copy}</p><div className="evo-showcase-tags">{service.showcase.tags.map((tag) => <span key={tag}>{tag}</span>)}</div><blockquote>{service.showcase.outcome}</blockquote><TextLink href={workLinks[service.slug] || "/works/"}>Explore selected work</TextLink></div></Reveal>
       </div></section>
+
+      {category && <section className="evo-section evo-service-industries"><div className="evo-shell">
+        <SectionHeading eyebrow="Industries we serve" title="Different sectors. The same attention to context." copy={`We shape ${service.shortName.toLowerCase()} around the audience, decision-making process and operating realities of your market.`} />
+        <div className="evo-service-industry-grid">{category.industries.map((industry, index) => <article key={industry}><span>0{index + 1}</span><h3>{industry}</h3><p>Relevant expertise adapted to the needs of {industry.toLowerCase()} teams and customers.</p></article>)}</div>
+      </div></section>}
+
+      <section className="evo-section evo-service-why"><div className="evo-shell">
+        <SectionHeading eyebrow="Why Evo Smart Technologies" title="Connected thinking. Specialist craft. Clear delivery." copy={`We bring strategy, creative work and digital delivery together around the real requirements of ${service.shortName.toLowerCase()}—with a senior team, visible decisions and a scope agreed before work begins.`} />
+        <div className="evo-service-why-grid">{[{ title: "Work from the real brief", copy: "We begin with your audience and business context rather than a preset package." }, { title: "Keep decisions visible", copy: "Clear milestones and useful reviews keep the work understandable and collaborative." }, { title: "Plan for the next step", copy: "A considered handover helps your team apply the work and decide what to improve next." }].map((item, index) => <article key={item.title}><span>0{index + 1}</span><h3>{item.title}</h3><p>{item.copy}</p></article>)}</div>
+      </div></section>
+
+      <ServicePortfolio categorySlug={service.slug} />
 
       <section className="evo-section evo-faq-section"><div className="evo-shell"><SectionHeading eyebrow="Service FAQs" title={`Questions about ${service.shortName}.`} copy={`Clear answers about ${service.shortName.toLowerCase()}, project scope and how Evo can help.`} /><FaqList items={service.faqs} /></div></section>
 

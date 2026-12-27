@@ -5,7 +5,8 @@ export type ServiceSlug =
   | "content-marketing"
   | "influencer-marketing"
   | "talent-management"
-  | "photography-video-production";
+  | "photography-video-production"
+  | "ai-solutions-automation";
 
 export type ServiceContent = {
   slug: ServiceSlug;
@@ -378,6 +379,53 @@ export const servicePages: Record<ServiceSlug, ServiceContent> = {
     ],
     ctaTitle: "Have a story worth putting in the frame?",
     related: ["content-marketing", "influencer-marketing", "brand-strategy-identity"],
+  },
+  "ai-solutions-automation": {
+    slug: "ai-solutions-automation",
+    shortName: "AI Solutions & Automation",
+    menuLabel: "AI assistants and connected workflows",
+    eyebrow: "AI Solutions & Automation",
+    title: "Make practical AI useful in the work you do every day.",
+    description: "We help teams identify the right use case, connect approved tools and information, and introduce AI or automation with human oversight and a clear way to measure its usefulness.",
+    metaTitle: "AI Solutions and Automation Services | Evo Smart Technologies",
+    metaDescription: "Explore AI agent, chatbot, workflow, WhatsApp and CRM automation services. Evo helps UAE businesses scope, build and test practical AI solutions.",
+    image: "/images/gen-ai-sculpture.webp",
+    imageAlt: "Generative AI visual concept for practical business automation",
+    secondaryImage: "/images/services/innovation.webp",
+    secondaryImageAlt: "Connected AI tools and business workflow concept",
+    accent: "blue",
+    heroNote: "Useful by design. Responsible by default.",
+    metrics: [{ value: "01", label: "Defined business use case" }, { value: "Human", label: "Review where it matters" }, { value: "Test", label: "Before wider rollout" }],
+    introTitle: "Start with the work, not the technology.",
+    introCopy: "AI is most useful when it addresses a real task and fits the people, information and systems already involved. We map the workflow first, then scope an appropriate solution with clear permissions, escalation and measurement.",
+    introPoints: ["A bounded use case before choosing a tool", "Approved data sources and access considered early", "Testing, handover and human oversight built into delivery"],
+    capabilitiesTitle: "Practical automation, grounded in your workflow.",
+    capabilitiesCopy: "Choose a focused build or connect several parts of a customer or internal journey. We make the scope, dependencies and operational responsibilities visible.",
+    capabilities: [
+      { title: "AI agent development", copy: "Purpose-built agents for defined tasks, with approved tools, limited permissions, representative testing and human checkpoints." },
+      { title: "AI chatbot development", copy: "Conversational experiences grounded in approved information, with clear fallbacks and a useful route to a person." },
+      { title: "Business process automation", copy: "Connected workflow steps, system integrations and exception handling to reduce repetitive manual coordination." },
+      { title: "WhatsApp automation", copy: "Structured enquiry and support flows with agreed templates, routing, opt-in and team handover requirements." },
+      { title: "CRM automation", copy: "Lead and customer workflows that help teams organise records, ownership, follow-up and reporting more consistently." },
+      { title: "Integration & measurement", copy: "Appropriate connections, access controls and usage measures to help teams understand how a solution performs." },
+    ],
+    featureEyebrow: "The responsible-AI checklist",
+    featureTitle: "Keep the human context in the system.",
+    featureCopy: "A useful prototype is only one part of delivery. We also consider what information a tool can access, when a person should review an action and what happens when the system is uncertain.",
+    featureItems: [{ title: "Boundaries", copy: "Define intended use, approved sources, permissions and tasks that should remain with a person." }, { title: "Evidence", copy: "Test normal cases, edge cases and failure paths before a team relies on the workflow." }, { title: "Ownership", copy: "Document who reviews, maintains and improves the solution after the initial launch." }],
+    processTitle: "From operational problem to tested workflow.",
+    process: [{ title: "Map", copy: "Understand the existing process, users, systems, data sensitivity and the problem worth solving." }, { title: "Design", copy: "Choose a practical approach and define human review, permissions, escalation and success measures." }, { title: "Build & test", copy: "Develop the integration or AI behaviour in stages and test edge cases with representative scenarios." }, { title: "Launch responsibly", copy: "Prepare the team, document ownership, monitor performance and plan ongoing improvement." }],
+    showcase: { label: "Illustrative AI workflow", title: "AI Project Analysis", copy: "A project-planning concept that turns complex delivery information into a clearer view of priorities and next steps. The case study describes reported project outcomes; any new solution is scoped and measured against its own baseline.", image: "/tek-assets/static/ai-analysis-front-7845830311d9e82526baea4c819be1b6.webp", imageAlt: "AI Project Analysis portfolio concept", tags: ["AI workflow", "Project analysis", "Decision support"], outcome: "Make useful context easier to act on." },
+    faqs: [
+      { question: "Which business processes are suitable for AI automation?", answer: "The best candidates are well-understood, repeated tasks with clear inputs, outputs and ownership. We assess exception rates, data sensitivity and the cost of mistakes before recommending automation or human review." },
+      { question: "Can an AI chatbot use our company information?", answer: "A chatbot can be designed around approved information sources, subject to technical and privacy requirements. We also plan for unanswered questions, source updates and escalation to your team." },
+      { question: "How do you keep AI solutions responsible?", answer: "We define intended use, access permissions and human checkpoints, then test representative and edge-case scenarios. Governance and compliance requirements depend on your industry and must be confirmed for each project." },
+      { question: "How much does AI automation cost?", answer: "Cost depends on the workflow, integrations, data readiness, testing and ongoing support. We first scope a specific use case and its requirements, then provide a tailored estimate rather than assuming a one-size-fits-all package." },
+      { question: "Will an AI project guarantee time or cost savings?", answer: "No fixed savings can be guaranteed. We agree a baseline and relevant measures during discovery, then evaluate the solution using observed performance after testing and rollout." },
+      { question: "Can you connect automation to WhatsApp or our CRM?", answer: "Potentially, subject to the selected platform, account setup, available APIs and your data policies. We confirm integration access and operational requirements during technical discovery." },
+    ],
+    ctaTitle: "Have a workflow worth making simpler?",
+    related: ["web-design-development", "seo-digital-marketing", "content-marketing"],
   },
 };
 

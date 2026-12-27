@@ -4,7 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { EvoLogo } from "@/app/brand";
-import { serviceList } from "./service-data";
+import { serviceCategories } from "./service-tree-data";
 import { ArrowIcon } from "./ui";
 
 export default function SiteHeader() {
@@ -22,7 +22,10 @@ export default function SiteHeader() {
       }
     };
     const onPointerDown = (event: PointerEvent) => {
-      if (open && headerRef.current && !headerRef.current.contains(event.target as Node)) setOpen(false);
+      if (headerRef.current && !headerRef.current.contains(event.target as Node)) {
+        setOpen(false);
+        setServicesOpen(false);
+      }
     };
     document.addEventListener("keydown", onKeyDown);
     document.addEventListener("pointerdown", onPointerDown);
@@ -31,7 +34,7 @@ export default function SiteHeader() {
       document.removeEventListener("keydown", onKeyDown);
       document.removeEventListener("pointerdown", onPointerDown);
     };
-  }, [open]);
+  }, [open, servicesOpen]);
 
   const isActive = (href: string) => href === "/" ? pathname === "/" : pathname.startsWith(href);
 
@@ -50,22 +53,33 @@ export default function SiteHeader() {
           <div className={`evo-nav-services${servicesOpen ? " is-expanded" : ""}`}>
             <div className="evo-nav-service-trigger">
               <Link href="/services/" className={isActive("/services/") ? "is-active" : ""}>Services</Link>
-              <button type="button" aria-label="Toggle services menu" aria-expanded={servicesOpen} onClick={() => setServicesOpen(!servicesOpen)}><span /></button>
+              <button type="button" aria-label="Toggle services menu" aria-expanded={servicesOpen} aria-controls="evo-services-menu" onClick={() => setServicesOpen(!servicesOpen)}><span /></button>
             </div>
-            <div className="evo-services-menu">
+            <div className="evo-services-menu" id="evo-services-menu">
               <div className="evo-services-menu-intro">
-                <span>EVO / EXPERTISE</span>
-                <h2>One team.<br />Every touchpoint.</h2>
+                <div>
+                  <span>EVO / EXPERTISE</span>
+                  <h2>Find the right expertise.</h2>
+                </div>
                 <p>Strategy, creativity and technology connected around your next business move.</p>
                 <Link href="/services/">Explore all services <ArrowIcon /></Link>
               </div>
               <div className="evo-services-menu-links">
-                {serviceList.map((service, index) => (
-                  <Link href={`/services/${service.slug}/`} key={service.slug}>
-                    <span>{String(index + 1).padStart(2, "0")}</span>
-                    <div><strong>{service.shortName}</strong><small>{service.menuLabel}</small></div>
-                    <ArrowIcon />
-                  </Link>
+                {serviceCategories.map((category, index) => (
+                  <section key={category.slug} className="evo-services-menu-category" aria-label={`${category.name} services`}>
+                    <Link href={`/services/${category.slug}/`} className="evo-services-menu-category-title">
+                      <span>{String(index + 1).padStart(2, "0")}</span>
+                      <strong>{category.name}</strong>
+                      <ArrowIcon />
+                    </Link>
+                    <ul>
+                      {category.services.map((service) => (
+                        <li key={service.slug}>
+                          <Link href={`/services/${category.slug}/${service.slug}/`}>{service.name}</Link>
+                        </li>
+                      ))}
+                    </ul>
+                  </section>
                 ))}
               </div>
             </div>
