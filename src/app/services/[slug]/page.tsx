@@ -1,24 +1,28 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import ServicePage from "@/components/evo/service-page";
-import { servicePages, serviceSlugs, type ServiceSlug } from "@/components/evo/service-data";
+import ServiceHubDetail from "@/components/evo/service-hub-detail";
+import { serviceHubList, serviceHubSlugs } from "@/components/evo/service-hub-data";
+
+export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return serviceSlugs.map((slug) => ({ slug }));
+  return serviceHubSlugs.map((slug) => ({ slug }));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
-  const service = servicePages[slug as ServiceSlug];
+  const service = serviceHubList.find((item) => item.slug === slug);
   if (!service) return {};
+  const url = `/services/${service.slug}/`;
+
   return {
     title: { absolute: service.metaTitle },
     description: service.metaDescription,
-    alternates: { canonical: `/services/${service.slug}/` },
+    alternates: { canonical: url },
     openGraph: {
       title: service.metaTitle,
       description: service.metaDescription,
-      url: `/services/${service.slug}/`,
+      url,
       images: [{ url: service.image, alt: service.imageAlt }],
     },
   };
@@ -26,13 +30,13 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
 export default async function ServiceRoute({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  const service = servicePages[slug as ServiceSlug];
+  const service = serviceHubList.find((item) => item.slug === slug);
   if (!service) notFound();
 
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "Service",
-    name: service.shortName,
+    name: service.name,
     description: service.metaDescription,
     provider: { "@type": "Organization", name: "Evo Smart Technologies", url: "https://www.evosmartech.com/" },
     areaServed: "United Arab Emirates",
@@ -42,7 +46,7 @@ export default async function ServiceRoute({ params }: { params: Promise<{ slug:
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, "\\u003c") }} />
-      <ServicePage service={service} />
+      <ServiceHubDetail service={service} />
     </>
   );
 }

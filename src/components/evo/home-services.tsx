@@ -2,12 +2,12 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { serviceList } from "./service-data";
+import { serviceHubList } from "./service-hub-data";
 import { ArrowIcon, SmartImage } from "./ui";
 
 export default function HomeServices() {
   const [activeIndex, setActiveIndex] = useState(0);
-  const activeService = serviceList[activeIndex];
+  const activeService = serviceHubList[activeIndex];
 
   return (
     <section className="evo-section evo-home-services" id="expertise">
@@ -21,7 +21,7 @@ export default function HomeServices() {
         </div>
         <div className="evo-home-services-showcase">
           <nav className="evo-home-services-nav" aria-label="Explore our services">
-            {serviceList.map((service, index) => (
+            {serviceHubList.map((service, index) => (
               <button
                 type="button"
                 key={service.slug}
@@ -30,7 +30,7 @@ export default function HomeServices() {
                 onClick={() => setActiveIndex(index)}
               >
                 <span>{String(index + 1).padStart(2, "0")}</span>
-                <strong>{service.shortName}</strong>
+                <strong>{service.name}</strong>
                 <i aria-hidden="true"><ArrowIcon /></i>
               </button>
             ))}
@@ -39,12 +39,12 @@ export default function HomeServices() {
             <div className="evo-home-services-art">
               <div className="evo-home-services-orbit" aria-hidden="true"><i /><i /><i /></div>
               <SmartImage src={activeService.image} alt={activeService.imageAlt} sizes="(max-width: 760px) 100vw, 58vw" />
-              <span className="evo-home-services-art-index">{String(activeIndex + 1).padStart(2, "0")} <i /> 07</span>
-              <span className="evo-home-services-art-label">EVO / {activeService.eyebrow}</span>
+              <span className="evo-home-services-art-index">{String(activeIndex + 1).padStart(2, "0")} <i /> 08</span>
+              <span className="evo-home-services-art-label">EVO / {activeService.name}</span>
             </div>
             <div className="evo-home-services-feature-copy">
-              <span>{activeService.menuLabel}</span>
-              <h3>{activeService.heroNote}</h3>
+              <span>{activeService.name}</span>
+              <h3>{activeService.headline}</h3>
               <p>{activeService.description}</p>
               <Link href={`/services/${activeService.slug}/`} className="evo-home-services-link">
                 Explore this service <ArrowIcon />

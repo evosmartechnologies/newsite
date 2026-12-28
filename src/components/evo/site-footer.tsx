@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { EvoLogo } from "@/app/brand";
-import { serviceList } from "./service-data";
+import { serviceHubList } from "./service-hub-data";
 import { ArrowIcon } from "./ui";
 
 export default function SiteFooter() {
@@ -23,7 +23,7 @@ export default function SiteFooter() {
           </div>
           <div className="evo-footer-services">
             <h2>Expertise</h2>
-            {serviceList.map((service) => <Link href={`/services/${service.slug}/`} key={service.slug}>{service.shortName}</Link>)}
+            {serviceHubList.map((service) => <Link href={`/services/${service.slug}/`} key={service.slug}>{service.name}</Link>)}
           </div>
           <div>
             <h2>Dubai, UAE</h2>

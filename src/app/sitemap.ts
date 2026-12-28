@@ -1,6 +1,5 @@
 import type { MetadataRoute } from "next";
-import { serviceList } from "@/components/evo/service-data";
-import { serviceCategories } from "@/components/evo/service-tree-data";
+import { serviceHubList } from "@/components/evo/service-hub-data";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://www.evosmartech.com";
@@ -13,13 +12,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ];
   return [
     ...corePages.map((page) => ({ url: `${baseUrl}${page.path || "/"}`, changeFrequency: "monthly" as const, priority: page.priority })),
-    ...serviceList.map((service) => ({ url: `${baseUrl}/services/${service.slug}/`, changeFrequency: "monthly" as const, priority: 0.8 })),
-    ...serviceCategories.flatMap((category) =>
-      category.services.map((service) => ({
-        url: `${baseUrl}/services/${category.slug}/${service.slug}/`,
-        changeFrequency: "monthly" as const,
-        priority: 0.7,
-      })),
-    ),
+    ...serviceHubList.map((service) => ({ url: `${baseUrl}/services/${service.slug}/`, changeFrequency: "monthly" as const, priority: 0.8 })),
   ];
 }

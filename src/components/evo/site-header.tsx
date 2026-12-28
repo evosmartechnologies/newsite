@@ -4,7 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { EvoLogo } from "@/app/brand";
-import { serviceCategories } from "./service-tree-data";
+import { serviceHubList } from "./service-hub-data";
 import { ArrowIcon } from "./ui";
 
 export default function SiteHeader() {
@@ -65,20 +65,14 @@ export default function SiteHeader() {
                 <Link href="/services/">Explore all services <ArrowIcon /></Link>
               </div>
               <div className="evo-services-menu-links">
-                {serviceCategories.map((category, index) => (
-                  <section key={category.slug} className="evo-services-menu-category" aria-label={`${category.name} services`}>
-                    <Link href={`/services/${category.slug}/`} className="evo-services-menu-category-title">
+                {serviceHubList.map((service, index) => (
+                  <section key={service.slug} className="evo-services-menu-category" aria-label={service.name}>
+                    <Link href={`/services/${service.slug}/`} className="evo-services-menu-category-title">
                       <span>{String(index + 1).padStart(2, "0")}</span>
-                      <strong>{category.name}</strong>
+                      <strong>{service.name}</strong>
                       <ArrowIcon />
                     </Link>
-                    <ul>
-                      {category.services.map((service) => (
-                        <li key={service.slug}>
-                          <Link href={`/services/${category.slug}/${service.slug}/`}>{service.name}</Link>
-                        </li>
-                      ))}
-                    </ul>
+                    <p>{service.summary}</p>
                   </section>
                 ))}
               </div>
