@@ -3,6 +3,9 @@ import { ProcessSteps } from "./cards";
 import { ArrowIcon, EvoButton, Eyebrow, FaqList, FinalCta, Reveal, SectionHeading, SmartImage } from "./ui";
 import { serviceHubPages, type ServiceHubContent } from "./service-hub-data";
 
+const capabilityId = (title: string) =>
+  `capability-${title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}`;
+
 export default function ServiceHubDetail({ service }: { service: ServiceHubContent }) {
   const related = service.related.map((slug) => serviceHubPages[slug]);
 
@@ -50,7 +53,7 @@ export default function ServiceHubDetail({ service }: { service: ServiceHubConte
           <div className="evo-hub-scope-grid">
             {service.workCovers.map((item, index) => (
               <Reveal key={item.title}>
-                <article>
+                <article id={capabilityId(item.title)}>
                   <span>{String(index + 1).padStart(2, "0")}</span>
                   <h3>{item.title}</h3>
                   <p>{item.copy}</p>
