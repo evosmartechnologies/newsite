@@ -13,22 +13,22 @@ export const solutionEntries: NavigationLink[] = [
   {
     label: "Brand & Market Direction",
     description: "Position your business with a clear audience, story and roadmap.",
-    href: "/services/brand-marketing-strategy/#what-we-cover",
+    href: "/solutions/brand-market-direction/",
   },
   {
     label: "Demand & Campaign Performance",
     description: "Connect paid campaigns to landing experiences and measurement.",
-    href: "/services/paid-campaigns-performance-marketing/#what-we-cover",
+    href: "/solutions/demand-campaign-performance/",
   },
   {
     label: "Content, Media & Creators",
     description: "Bring production, talent and distribution together around the brief.",
-    href: "/services/media-production-product-shoots-advertisements/#what-we-cover",
+    href: "/solutions/content-media-creators/",
   },
   {
     label: "AI-Enabled Customer Journeys",
     description: "Plan practical customer workflows with clear human oversight.",
-    href: "/services/ai-automation-customer-relationships/#what-we-cover",
+    href: "/solutions/ai-enabled-customer-journeys/",
   },
 ];
 
@@ -182,7 +182,7 @@ export const technologyServiceCategories: NavigationCategory[] = [
       {
         label: "Custom AI software",
         description: "Build AI applications around existing business systems.",
-        href: "/ai-automation/",
+        href: "/ai-automation/#custom-ai-software-development",
       },
     ],
   },
@@ -190,19 +190,24 @@ export const technologyServiceCategories: NavigationCategory[] = [
     title: "Data, AI & Automation",
     links: [
       {
-        label: "Generative AI and AI agents",
-        description: "Develop AI models, agents and copilots for defined tasks.",
-        href: "/ai-automation/",
+        label: "Generative AI development",
+        description: "Design AI models for useful, repeatable outputs.",
+        href: "/ai-automation/#generative-ai-development-services",
+      },
+      {
+        label: "AI agents and copilots",
+        description: "Automate defined work with trained AI agents.",
+        href: "/ai-automation/#ai-agent-solutions",
       },
       {
         label: "AI integration and optimization",
         description: "Connect AI tools to current systems and workflows.",
-        href: "/ai-automation/",
+        href: "/ai-automation/#ai-system-integration-optimization",
       },
       {
         label: "Customer relationship automation",
         description: "Map lead flows, follow-ups and human handoffs.",
-        href: "/services/ai-automation-customer-relationships/",
+        href: "/services/ai-automation-customer-relationships/#capability-crm-recommendations",
       },
     ],
   },
@@ -212,7 +217,7 @@ export const technologyServiceCategories: NavigationCategory[] = [
       {
         label: "AI consulting",
         description: "Align technology choices with business goals.",
-        href: "/ai-automation/",
+        href: "/ai-automation/#ai-consulting-services",
       },
     ],
   },
@@ -222,7 +227,7 @@ export const technologyServiceCategories: NavigationCategory[] = [
       {
         label: "Responsible AI validation",
         description: "Include fairness, transparency and validation in delivery.",
-        href: "/ai-automation/",
+        href: "/ai-automation/#responsible-ai-validation",
       },
       {
         label: "Website performance and accessibility",

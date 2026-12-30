@@ -15,6 +15,10 @@ import {
 
 type MenuId = "solutions" | "marketing" | "technology";
 
+function isWithinMenu(element: HTMLElement, target: EventTarget | null) {
+  return target instanceof Node && element.contains(target);
+}
+
 export default function SiteHeader() {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
@@ -80,7 +84,7 @@ export default function SiteHeader() {
     setOpenMenu(id);
   };
   const handleMenuPointerLeave = (id: MenuId, element: HTMLDivElement, relatedTarget: EventTarget | null) => {
-    if (!element.contains(relatedTarget as Node | null)) {
+    if (!isWithinMenu(element, relatedTarget)) {
       if (hoverOpenedMenuRef.current === id) hoverOpenedMenuRef.current = null;
       if (!element.contains(document.activeElement)) setOpenMenu(null);
     }
@@ -233,7 +237,7 @@ function NavigationMenu({
       }}
       onPointerLeave={(event) => onMenuPointerLeave(id, event.currentTarget, event.relatedTarget)}
       onBlur={(event) => {
-        if (!event.currentTarget.contains(event.relatedTarget as Node | null)) onOpen(null);
+        if (!isWithinMenu(event.currentTarget, event.relatedTarget)) onOpen(null);
       }}
     >
       <div className="evo-nav-trigger">
