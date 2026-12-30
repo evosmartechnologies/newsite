@@ -146,8 +146,8 @@ export default function SiteHeader() {
           <NavigationMenu
             id="technology"
             title="Technology Services"
-            href="/ai-automation/"
-            isActive={isActive("/ai-automation/")}
+            href="/technology-services/"
+            isActive={isActive("/technology-services/") || isActive("/ai-automation/")}
             isOpen={openMenu === "technology"}
             onOpen={setOpenMenu}
             onMenuPointerEnter={handleMenuPointerEnter}

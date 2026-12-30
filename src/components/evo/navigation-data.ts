@@ -177,12 +177,12 @@ export const technologyServiceCategories: NavigationCategory[] = [
       {
         label: "Website and commerce experiences",
         description: "Explore web, e-commerce, performance and integration work.",
-        href: "/solutions/#websites",
+        href: "/technology-services/websites-commerce/",
       },
       {
         label: "Custom AI software",
         description: "Build AI applications around existing business systems.",
-        href: "/ai-automation/#custom-ai-software-development",
+        href: "/technology-services/custom-ai-software-development/",
       },
     ],
   },
@@ -192,17 +192,17 @@ export const technologyServiceCategories: NavigationCategory[] = [
       {
         label: "Generative AI development",
         description: "Design AI models for useful, repeatable outputs.",
-        href: "/ai-automation/#generative-ai-development-services",
+        href: "/technology-services/generative-ai-development/",
       },
       {
         label: "AI agents and copilots",
         description: "Automate defined work with trained AI agents.",
-        href: "/ai-automation/#ai-agent-solutions",
+        href: "/technology-services/ai-agents-copilots/",
       },
       {
         label: "AI integration and optimization",
         description: "Connect AI tools to current systems and workflows.",
-        href: "/ai-automation/#ai-system-integration-optimization",
+        href: "/technology-services/ai-integration-optimization/",
       },
       {
         label: "Customer relationship automation",
@@ -217,7 +217,7 @@ export const technologyServiceCategories: NavigationCategory[] = [
       {
         label: "AI consulting",
         description: "Align technology choices with business goals.",
-        href: "/ai-automation/#ai-consulting-services",
+        href: "/technology-services/ai-consulting/",
       },
     ],
   },
@@ -227,12 +227,12 @@ export const technologyServiceCategories: NavigationCategory[] = [
       {
         label: "Responsible AI validation",
         description: "Include fairness, transparency and validation in delivery.",
-        href: "/ai-automation/#responsible-ai-validation",
+        href: "/technology-services/responsible-ai-validation/",
       },
       {
         label: "Website performance and accessibility",
         description: "Review digital experiences and integrations.",
-        href: "/solutions/#websites",
+        href: "/technology-services/website-performance-accessibility/",
       },
     ],
   },

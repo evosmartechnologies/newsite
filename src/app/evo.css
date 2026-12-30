@@ -510,3 +510,39 @@ body{background:var(--evo-paper)}
 .evo-solution-faq .evo-faq-list{margin-left:auto}
 @media(max-width:960px){.evo-solution-detail-hero{padding-top:120px}.evo-solution-detail-hero-grid{grid-template-columns:1fr;gap:20px}.evo-solution-detail-hero-copy{max-width:760px;padding:22px 0 5px}.evo-solution-detail-hero-media{width:min(100%,700px);min-height:0;aspect-ratio:1.18;margin-inline:auto}.evo-solution-page-nav>a{gap:7px;font-size:11px}.evo-solution-page-nav>a+a{padding-left:9px}.evo-solution-what-inner{grid-template-columns:1fr;gap:30px}.evo-solution-what-note{max-width:520px}.evo-solution-coverage-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.evo-solution-process-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.evo-solution-related-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.evo-solution-detail-hero{padding:101px 0 0}.evo-solution-detail-hero-copy{padding-top:20px}.evo-solution-breadcrumb{margin-bottom:28px;font-size:10px}.evo-solution-detail-hero-copy h1{margin:21px 0 16px;font-size:clamp(42px,10.5vw,58px)}.evo-solution-detail-hero-copy>p{font-size:14px}.evo-solution-detail-actions{gap:16px;margin-top:23px}.evo-solution-detail-actions .evo-button{min-height:51px;padding-left:18px;font-size:12px}.evo-solution-detail-actions .evo-button>i{width:36px;height:36px}.evo-solution-detail-actions .evo-text-link{font-size:11px}.evo-solution-detail-hero-media{aspect-ratio:.93;border-radius:15px}.evo-solution-video-tag,.evo-solution-video-caption{left:13px;padding:9px 10px;font-size:8px}.evo-solution-video-tag{top:13px}.evo-solution-video-caption{bottom:13px}.evo-solution-page-nav{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:23px}.evo-solution-page-nav>a{min-height:57px;font-size:11px}.evo-solution-page-nav>a+a{padding-left:0;border-left:0}.evo-solution-page-nav>a:nth-child(even){padding-left:10px;border-left:1px solid #ffffff2e}.evo-solution-what-inner{gap:25px}.evo-solution-what-inner .evo-section-heading>p{margin-top:18px;font-size:15px}.evo-solution-what-note{padding:20px}.evo-solution-what-note>p{font-size:20px}.evo-solution-coverage-grid,.evo-solution-process-grid,.evo-solution-outcomes-grid,.evo-solution-related-grid{grid-template-columns:1fr}.evo-solution-coverage-card{min-height:220px;padding:20px}.evo-solution-coverage-card h3{margin-top:24px;font-size:20px}.evo-solution-process .evo-section-heading{margin-bottom:34px}.evo-solution-process-card{min-height:0;padding:21px}.evo-solution-process-card h3{margin:23px 0 8px;font-size:23px}.evo-solution-outcome{grid-template-columns:35px 1fr;gap:12px;padding:21px 0}.evo-solution-outcome h3{font-size:21px}.evo-solution-outcome p{font-size:13px}.evo-solution-related-card{min-height:160px;padding:20px}.evo-solution-related-card>span{font-size:22px}.evo-solution-faq .evo-section-heading{margin-bottom:35px}.evo-solution-faq .evo-faq-list{margin:0}.evo-solution-faq .evo-faq-list summary{grid-template-columns:33px 1fr 30px;gap:9px;padding:19px 0}.evo-solution-faq .evo-faq-list h3{font-size:18px}.evo-solution-faq .evo-faq-list details>div{padding:0 12px 20px 42px}.evo-solution-faq .evo-faq-list details p{font-size:14px}}
+
+/* Technology service pages and overview */
+.evo-tech-overview [id],.evo-technology-detail [id]{scroll-margin-top:112px}
+.evo-tech-detail-nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:35px;border-top:1px solid #ffffff2e}
+.evo-tech-detail-nav>a{display:flex;min-height:70px;align-items:center;gap:11px;padding:12px 12px 12px 0;border-bottom:1px solid #ffffff2e;color:#fff;font-size:12px;font-weight:600;transition:color .2s}
+.evo-tech-detail-nav>a+a{padding-left:14px;border-left:1px solid #ffffff2e}
+.evo-tech-detail-nav>a>span{align-self:flex-start;padding-top:3px;color:#a6a7af;font-size:9px}
+.evo-tech-detail-nav>a>.evo-arrow-icon{width:14px;margin-left:auto;color:var(--evo-lime);transition:transform .2s}
+.evo-tech-detail-nav>a:hover{color:var(--evo-lime)}
+.evo-tech-detail-nav>a:hover>.evo-arrow-icon{transform:translate(3px,-3px)}
+.evo-tech-outcomes{background:var(--evo-paper)}
+.evo-tech-outcomes-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:60px}
+.evo-tech-outcome{display:grid;grid-template-columns:44px 1fr;gap:18px;padding:25px 0;border-top:1px solid var(--evo-line)}
+.evo-tech-outcome>span{color:var(--evo-violet);font-size:10px;font-weight:700;letter-spacing:.1em}
+.evo-tech-outcome h3{margin:0 0 9px;font-size:24px;line-height:1.15;letter-spacing:-.035em}
+.evo-tech-outcome p{max-width:520px;margin:0;color:var(--evo-muted);font-size:14px;line-height:1.65}
+.evo-tech-overview-hero{padding-bottom:85px}
+.evo-tech-overview-intro{background:#fff}
+.evo-tech-overview-services{background:var(--evo-paper)}
+.evo-tech-overview-groups{display:grid;gap:72px}
+.evo-tech-overview-group{padding-top:45px;border-top:1px solid var(--evo-line)}
+.evo-tech-overview-group-heading{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:45px;align-items:start;margin-bottom:27px}
+.evo-tech-overview-group-heading>p{max-width:560px;margin:0;color:var(--evo-muted);font-size:15px}
+.evo-tech-overview-group .evo-hub-scope-grid article{display:flex;min-height:260px;flex-direction:column}
+.evo-tech-overview-group .evo-hub-scope-grid article h3{max-width:300px}
+.evo-tech-overview-link{display:flex;align-items:center;gap:9px;margin-top:auto;padding-top:20px;color:var(--evo-ink);font-size:11px;font-weight:600}
+.evo-tech-overview-link .evo-arrow-icon{width:14px;color:var(--evo-violet);transition:transform .2s}
+.evo-tech-overview-link:hover{color:var(--evo-violet)}
+.evo-tech-overview-link:hover .evo-arrow-icon{transform:translate(3px,-3px)}
+.evo-tech-overview-process-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}
+.evo-tech-overview-process-card{min-height:205px;padding:23px;border:1px solid #ffffff24;border-radius:14px;background:#ffffff06}
+.evo-tech-overview-process-card>span{color:var(--evo-lime);font-size:10px;letter-spacing:.1em}
+.evo-tech-overview-process-card h3{margin:39px 0 9px;color:#fff;font-size:23px}
+.evo-tech-overview-process-card p{margin:0;color:#b5b6bd;font-size:13px;line-height:1.6}
+@media(max-width:960px){.evo-tech-detail-nav>a{gap:7px;font-size:11px}.evo-tech-detail-nav>a+a{padding-left:9px}.evo-tech-overview-group-heading{grid-template-columns:1fr 1.2fr;gap:25px}.evo-tech-overview-process-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.evo-tech-detail-nav{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:22px}.evo-tech-detail-nav>a{min-height:57px;font-size:11px}.evo-tech-detail-nav>a+a{padding-left:0;border-left:0}.evo-tech-detail-nav>a:nth-child(even){padding-left:10px;border-left:1px solid #ffffff2e}.evo-tech-outcomes-grid{grid-template-columns:1fr}.evo-tech-outcome{grid-template-columns:35px 1fr;gap:12px;padding:21px 0}.evo-tech-outcome h3{font-size:21px}.evo-tech-outcome p{font-size:13px}.evo-tech-overview-hero{padding-bottom:58px}.evo-tech-overview-group-heading{grid-template-columns:1fr;gap:13px}.evo-tech-overview-group-heading>p{font-size:14px}.evo-tech-overview-groups{gap:42px}.evo-tech-overview-group{padding-top:32px}.evo-tech-overview-group .evo-hub-scope-grid article{min-height:0}.evo-tech-overview-process-grid{grid-template-columns:1fr;gap:10px}.evo-tech-overview-process-card{min-height:0;padding:21px}.evo-tech-overview-process-card h3{margin:22px 0 7px}}

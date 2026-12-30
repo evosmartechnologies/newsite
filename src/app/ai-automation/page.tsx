@@ -1,5 +1,13 @@
-import ExactAIPage from '@/components/studio/exact-ai-page';
+import type { Metadata } from "next";
+import TechnologyServicesOverview from "@/components/evo/technology-services-overview";
 
-export const metadata={title:'AI & Automation',description:'AI development, generative AI, machine learning, and automation services from Evo Smart Technologies.'};
+export const metadata: Metadata = {
+  title: "Technology Services",
+  description:
+    "Explore Evo Smart Technologies services for websites, custom AI software, generative AI, agents, integrations, consulting, validation, performance and accessibility.",
+  alternates: { canonical: "/technology-services/" },
+};
 
-export default function AIAutomationPage(){return <ExactAIPage/>}
+export default function AIAutomationPage() {
+  return <TechnologyServicesOverview />;
+}
