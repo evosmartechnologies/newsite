@@ -277,7 +277,7 @@ function NavigationMenu({
                     </button>
                     <ul id={`${categoryId}-links`} className="evo-nav-category-links" hidden={!expanded}>
                       {category.links.map((item) => (
-                        <li key={item.href}>
+                        <li key={item.label}>
                           <Link href={item.href}>
                             <span>{item.label}</span>
                             {item.description && <small>{item.description}</small>}
