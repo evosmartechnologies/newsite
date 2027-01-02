@@ -271,7 +271,7 @@ body{background:var(--evo-paper)}
 .evo-hub-hero-link:hover{color:var(--evo-lime)}
 .evo-hub-hero-link:hover .evo-arrow-icon{transform:translate(3px,-3px)}
 .evo-hub-hero-image{position:relative;min-height:520px;aspect-ratio:1.04;overflow:hidden;border:1px solid #ffffff24;border-radius:20px;background:#252630}
-.evo-hub-hero-image>img{transition:transform .7s}
+.evo-hub-hero-image>img{object-fit:cover;transition:transform .7s}
 .evo-hub-hero-image:hover>img{transform:scale(1.035)}
 .evo-hub-hero-image:after{position:absolute;inset:50% 0 0;background:linear-gradient(transparent,#10111499);content:""}
 .evo-hub-hero-image>span{position:absolute;z-index:1;right:18px;bottom:18px;padding:10px 13px;border:1px solid #ffffff40;border-radius:30px;background:#171820bf;color:#fff;font-size:9px;letter-spacing:.13em}
@@ -352,8 +352,12 @@ body{background:var(--evo-paper)}
 .evo-nav-categories{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;gap:20px 24px}
 .evo-nav-categories-technology{grid-template-columns:repeat(2,minmax(0,1fr))}
 .evo-nav-category{min-width:0}
-.evo-nav-category-toggle{display:flex;width:100%;align-items:center;justify-content:space-between;gap:8px;padding:0 0 9px;border:0;border-bottom:1px solid #e8e8e3;background:transparent;color:var(--evo-ink);text-align:left;font-size:14px;font-weight:700;line-height:1.3}
-.evo-nav-category-toggle>i{width:6px;height:6px;flex:none}
+.evo-nav-category-toggle{display:flex;width:100%;align-items:flex-start;justify-content:space-between;gap:8px;padding:0 0 9px;border:0;border-bottom:1px solid #e8e8e3;background:transparent;color:var(--evo-ink);text-align:left;font-size:14px;font-weight:700;line-height:1.3}
+.evo-nav-category-toggle>i{width:6px;height:6px;flex:none;margin-top:5px}
+.evo-nav-category-title-wrap{display:grid;min-width:0;gap:4px}
+.evo-nav-category-heading{display:flex;align-items:baseline;gap:7px}
+.evo-nav-category-index{color:var(--evo-violet);font-size:9px;font-weight:700;letter-spacing:.08em}
+.evo-nav-category-primary{display:block;color:#85868b;font-size:9px;font-weight:500;line-height:1.4}
 .evo-nav-category-links{display:grid;gap:0;list-style:none;margin:5px 0 0;padding:0}
 .evo-nav-category-links[hidden]{display:none}
 .evo-nav-category-links li a{display:block;padding:8px 0;color:#62646a;font-size:12px;line-height:1.4;transition:color .2s}

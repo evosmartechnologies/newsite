@@ -4,6 +4,7 @@ import SiteFooter from "@/components/evo/site-footer";
 import MotionObserver from "@/components/evo/motion";
 import "./globals.css";
 import "./evo.css";
+import "./marketing-services.css";
 import "./whatsapp-widget.css";
 import WhatsAppWidget from "@/components/evo/whatsapp-widget";
 

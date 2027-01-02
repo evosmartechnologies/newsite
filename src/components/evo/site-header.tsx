@@ -276,7 +276,17 @@ function NavigationMenu({
                       aria-controls={`${categoryId}-links`}
                       onClick={() => onToggleCategory?.(categoryId)}
                     >
-                      <span>{category.title}</span>
+                      <span className="evo-nav-category-title-wrap">
+                        <span className="evo-nav-category-heading">
+                          {id === "marketing" && <span className="evo-nav-category-index" aria-hidden="true">{String(index + 1).padStart(2, "0")}</span>}
+                          <span>{category.title}</span>
+                        </span>
+                        {category.primaryServices && (
+                          <small className="evo-nav-category-primary">
+                            {category.primaryServices.join(" + ")}
+                          </small>
+                        )}
+                      </span>
                       <i aria-hidden="true" />
                     </button>
                     <ul id={`${categoryId}-links`} className="evo-nav-category-links" hidden={!expanded}>

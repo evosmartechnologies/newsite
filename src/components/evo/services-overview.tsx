@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ProcessSteps } from "./cards";
+import { marketingCategoryGroups } from "./marketing-category-data";
 import { serviceHubList } from "./service-hub-data";
 import { ArrowIcon, EvoButton, Eyebrow, FaqList, FinalCta, SectionHeading } from "./ui";
 
@@ -29,7 +30,7 @@ export default function ServicesOverview() {
               <h1>Big ambitions.<br /><span>Connected expertise.</span></h1>
               <p>Bring the right specialists around your next move. From strategy and production to performance, publishing and AI workflows, our services work better together.</p>
               <div className="evo-services-hero-actions">
-                <EvoButton href="#service-index" variant="lime">Explore our services</EvoButton>
+                <EvoButton href="#marketing-categories" variant="lime">Explore our services</EvoButton>
                 <Link href="/contact/" className="evo-services-hero-contact">Tell us what you’re planning <ArrowIcon /></Link>
               </div>
             </div>
@@ -49,6 +50,25 @@ export default function ServicesOverview() {
             <div><strong>04</strong><span>clear delivery phases</span></div>
             <div><strong>01</strong><span>team around your goals</span></div>
           </div>
+        </div>
+      </section>
+
+      <section className="evo-section evo-marketing-category-index" id="marketing-categories">
+        <div className="evo-shell">
+          <SectionHeading
+            eyebrow="Marketing services / nine discovery groupings"
+            title="Find the capability that fits your next move."
+            copy="Explore the approved capabilities across Evo’s existing services. Every card opens its original service page and capability."
+          />
+          <nav className="evo-marketing-category-index-grid" aria-label="Explore marketing service categories">
+            {marketingCategoryGroups.map((category, index) => (
+              <Link href={category.href} key={category.id}>
+                <span>{String(index + 1).padStart(2, "0")}</span>
+                <strong>{category.title}</strong>
+                <ArrowIcon />
+              </Link>
+            ))}
+          </nav>
         </div>
       </section>
 

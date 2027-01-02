@@ -1,3 +1,5 @@
+import { marketingCategoryGroups } from "./marketing-category-data";
+
 export type NavigationLink = {
   label: string;
   href: string;
@@ -6,6 +8,8 @@ export type NavigationLink = {
 
 export type NavigationCategory = {
   title: string;
+  href?: string;
+  primaryServices?: string[];
   links: NavigationLink[];
 };
 
@@ -32,143 +36,15 @@ export const solutionEntries: NavigationLink[] = [
   },
 ];
 
-export const marketingServiceCategories: NavigationCategory[] = [
-  {
-    title: "Brand",
-    links: [
-      {
-        label: "Positioning and differentiation",
-        description: "Find a credible place in the market.",
-        href: "/services/brand-marketing-strategy/#capability-positioning-and-differentiation",
-      },
-      {
-        label: "Message architecture",
-        description: "Build a practical hierarchy of brand messages.",
-        href: "/services/brand-marketing-strategy/#capability-message-architecture",
-      },
-    ],
-  },
-  {
-    title: "Social",
-    links: [
-      {
-        label: "Channel strategy",
-        description: "Give each selected social channel a clear role.",
-        href: "/services/social-media-community-marketing/#capability-channel-strategy",
-      },
-      {
-        label: "Community prompts",
-        description: "Invite useful conversation with your audience.",
-        href: "/services/social-media-community-marketing/#capability-community-prompts",
-      },
-    ],
-  },
-  {
-    title: "Media",
-    links: [
-      {
-        label: "Product photography",
-        description: "Create accurate product imagery for its sales context.",
-        href: "/services/media-production-product-shoots-advertisements/#capability-product-photography",
-      },
-      {
-        label: "PR story development",
-        description: "Shape substantiated stories and press materials.",
-        href: "/services/media-publishing-pr-distribution/#capability-pr-story-development",
-      },
-    ],
-  },
-  {
-    title: "Data",
-    links: [
-      {
-        label: "Conversion measurement and reporting",
-        description: "Connect campaign delivery with available business outcomes.",
-        href: "/services/paid-campaigns-performance-marketing/#capability-conversion-measurement-and-reporting",
-      },
-      {
-        label: "Search-intent and content mapping",
-        description: "Match audience questions to useful pages.",
-        href: "/services/seo-ai-search-visibility/#capability-search-intent-and-content-mapping",
-      },
-    ],
-  },
-  {
-    title: "Experience",
-    links: [
-      {
-        label: "Customer-journey mapping",
-        description: "Identify delays, duplicated steps and human handoffs.",
-        href: "/services/ai-automation-customer-relationships/#capability-customer-journey-mapping",
-      },
-      {
-        label: "Audience and customer insight",
-        description: "Organise evidence into needs and decision patterns.",
-        href: "/services/brand-marketing-strategy/#capability-audience-and-customer-insight",
-      },
-    ],
-  },
-  {
-    title: "Studio",
-    links: [
-      {
-        label: "Creative and production concepting",
-        description: "Turn a communication goal into a visual treatment.",
-        href: "/services/media-production-product-shoots-advertisements/#capability-creative-and-production-concepting",
-      },
-      {
-        label: "Casting direction and shortlisting",
-        description: "Find people suited to the role, tone and audience.",
-        href: "/services/models-talent-creator-collaboration/#capability-casting-direction-and-shortlisting",
-      },
-    ],
-  },
-  {
-    title: "Platforms",
-    links: [
-      {
-        label: "Platform discovery presence",
-        description: "Assess relevant directories and discovery platforms.",
-        href: "/services/seo-ai-search-visibility/#capability-platform-discovery-presence",
-      },
-      {
-        label: "Owned-channel publishing",
-        description: "Prepare content for channels your business controls.",
-        href: "/services/media-publishing-pr-distribution/#capability-owned-channel-publishing",
-      },
-    ],
-  },
-  {
-    title: "Commerce",
-    links: [
-      {
-        label: "Landing-page alignment",
-        description: "Reduce friction between an ad and its next step.",
-        href: "/services/paid-campaigns-performance-marketing/#capability-landing-page-alignment",
-      },
-      {
-        label: "Production asset libraries",
-        description: "Organise approved assets for ongoing publishing.",
-        href: "/services/media-production-product-shoots-advertisements/#capability-production-asset-libraries",
-      },
-    ],
-  },
-  {
-    title: "Artificial Intelligence",
-    links: [
-      {
-        label: "AI search visibility readiness",
-        description: "Prepare accurate brand information for emerging discovery.",
-        href: "/services/seo-ai-search-visibility/#capability-ai-search-visibility-readiness",
-      },
-      {
-        label: "FAQ and prompt design",
-        description: "Ground AI responses in approved content and guidance.",
-        href: "/services/ai-automation-customer-relationships/#capability-faq-and-prompt-design",
-      },
-    ],
-  },
-];
+export const marketingServiceCategories: NavigationCategory[] = marketingCategoryGroups.map((category) => ({
+  title: category.title,
+  href: category.href,
+  primaryServices: category.primaryServices,
+  links: category.menuCapabilities.map((capability) => ({
+    label: capability.menuLabel ?? capability.title,
+    href: capability.href,
+  })),
+}));
 
 export const technologyServiceCategories: NavigationCategory[] = [
   {
